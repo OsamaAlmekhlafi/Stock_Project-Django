@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %} Incoming Return Operation Detail {% endblock title %}
+
+{% block content %}
+
+<div class="container">
+    <h2 style="color: #575757; font-weight: bold;">Incoming Return Operation Details</h2>
+    <hr>
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Return Operation Information</div>
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <th>Operation ID</th>
+                    <td>{{ return_operation.id }}</td>
+                </tr>
+                <tr>
+                    <th>Stock</th>
+                    <td>{{ return_operation.stock.name }}</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>{{ return_operation.date }}</td>
+                </tr>
+                <tr>
+                    <th>Paper Number</th>
+                    <td>{{ return_operation.paper_number }}</td>
+                </tr>
+                <tr>
+                    <th>Supplier</th>
+                    <td>{{ return_operation.supplier }}</td>
+                </tr>
+                <tr>
+                    <th>Station</th>
+                    <td>{{ return_operation.station.name }}</td>
+                </tr>
+                <tr>
+                    <th>Return Order Number</th>
+                    <td>{{ return_operation.return_order_number }}</td>
+                </tr>
+                <tr>
+                    <th>Deliverer Name</th>
+                    <td>{{ return_operation.deliverer_name }}</td>
+                </tr>
+                <tr>
+                    <th>Deliverer ID Number</th>
+                    <td>{{ return_operation.deliverer_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver Name</th>
+                    <td>{{ return_operation.receiver_name }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver ID Number</th>
+                    <td>{{ return_operation.receiver_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Statement</th>
+                    <td>{{ return_operation.statement }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+    <!-- جدول العناصر المرتبطة بعملية الإرجاع -->
+    <div class="panel panel-default">
+        <div class="panel-heading">Items in Return Operation</div>
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in returned_items %}
+                <tr>
+                    <td>{{ item.category.name }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>{{ item.notes }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+    <div>
+        <a href="{% url 'incomreturn_list' %}" class="btn btn-secondary">Back to List</a>
+    </div>
+</div>
+
+{% endblock content %}

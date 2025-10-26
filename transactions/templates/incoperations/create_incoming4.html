@@ -1,0 +1,216 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load crispy_forms_tags %}
+{% load i18n %}
+
+
+{% load static %}
+
+{% block title %} {% trans "New Incoming Operation" %} {% endblock title %}
+
+{% block content %}
+    <div style="color:#575757; font-weight: bold; font-size: 3rem; border-bottom: 1px solid white;">
+        {% trans "New Incoming Operation" %}
+    </div>
+    <br>
+
+    <form method="post" class="panel panel-default">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+
+        <div class="panel-heading panel-heading-text">
+            {% trans "Operation Details" %}
+        </div>
+        <div class="panel-body">
+            <!-- عرض الأخطاء -->
+            {{ form.stock.errors }}
+            {{ form.date.errors }}
+            {{ form.paper_number.errors }}
+            {{ form.supplier.errors }}
+            {{ form.station.errors }}
+            {{ form.supply_order_number.errors }}
+            {{ form.deliverer_name.errors }}
+            {{ form.deliverer_id_number.errors }}
+            {{ form.receiver_name.errors }}
+            {{ form.statement.errors }}
+            
+            {{ form.receiver_id_number.errors }}
+            {% for error in form.non_field_errors %}
+                <div class="alert alert-danger">{{ error }}</div>
+            {% endfor %}
+
+            <!-- الحقول -->
+            <div class="form-group">
+                <label for="{{ form.stock.id_for_label }}" class="panel-body-text">{% trans "Stock" %}:</label>
+                {{ form.stock }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.date.id_for_label }}" class="panel-body-text">{% trans "Date" %}:</label>
+                <p>{{ form.date }}</p>
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.paper_number.id_for_label }}" class="panel-body-text">{% trans "Paper Number" %}:</label>
+                {{ form.paper_number }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.supplier.id_for_label }}" class="panel-body-text">{% trans "Supplier" %}:</label>
+                {{ form.supplier }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.station.id_for_label }}" class="panel-body-text">{% trans "Station" %}:</label>
+                {{ form.station }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.supply_order_number.id_for_label }}" class="panel-body-text">{% trans "Supply Order Number" %}:</label>
+                {{ form.supply_order_number }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.deliverer_name.id_for_label }}" class="panel-body-text">{% trans "Deliverer Name" %}:</label>
+                {{ form.deliverer_name }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.deliverer_id_number.id_for_label }}" class="panel-body-text">{% trans "Deliverer ID Number" %}:</label>
+                {{ form.deliverer_id_number }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.receiver_name.id_for_label }}" class="panel-body-text">{% trans "Receiver Name" %}:</label>
+                {{ form.receiver_name }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.receiver_id_number.id_for_label }}" class="panel-body-text">{% trans "Receiver ID Number" %}:</label>
+                {{ form.receiver_id_number }}
+            </div>
+
+            <div class="form-group">
+                <label for="{{ form.statement.id_for_label }}" class="panel-body-text">{% trans "Statement" %}:</label>
+                {{ form.statement }}
+            </div>
+        </div>
+
+        <br>
+
+        <div class="panel panel-default">
+            <div class="panel-heading panel-heading-text">
+                {% trans "Incoming Items" %}
+            </div>
+            
+            <div id="incomingitem"> 
+                <div class="panel-body">
+                {% for iform in formset %}
+                    <div class="row form-row">
+                        <div class="form-group col-md-6">
+                            <label class="panel-body-text">{% trans "Category" %}:</label>
+                            {{ iform.category }}
+                        </div>
+                        <div class="form-group col-md-2">
+                            <label class="panel-body-text">{% trans "Quantity" %}:</label>
+                            {{ iform.quantity }}
+                        </div>
+                        <div class="form-group col-md-3">
+                            <label class="panel-body-text">{% trans "Notes" %}:</label>
+                            {{ iform.notes }}
+                        </div>
+                        <div class="form-group col-md-1">
+                            <button class="form-control btn btn-danger remove-form-row">-</button>
+                        </div>
+                    </div>
+                {% endfor %}
+                    <div style="text-align: right;">                    
+                        <a href="#" class="add-form-row">{% trans "+ Add More" %}</a>
+                    </div>
+                </div>
+            </div>
+
+            <br>
+
+            <div class="align-middle">
+                <button type="submit" class="btn btn-success">{% trans "Add Incoming Operation" %}</button>
+                <button type="reset" class="btn btn-danger">{% trans "Reset" %}</button>
+                <a href="{% url "incoming_list" %}" class="btn btn-secondary">{% trans "Cancel" %}</a>
+            </div>
+        </div>
+    </form>
+    
+
+
+
+    <!-- Custom JS to add and remove item forms -->
+    <script type="text/javascript" src="{% static 'js/jquery-3.2.1.slim.min.js' %}"></script>
+    <script type="text/javascript">
+        var total = 1;
+
+        function updateElementIndex(el, prefix, ndx) {
+            var id_regex = new RegExp('(' + prefix + '-\\d+)');
+            var replacement = prefix + '-' + ndx;
+            if ($(el).attr("for")) $(el).attr("for", $(el).attr("for").replace(id_regex, replacement));
+            if (el.id) el.id = el.id.replace(id_regex, replacement);
+            if (el.name) el.name = el.name.replace(id_regex, replacement);
+        }
+
+        function cloneMore(selector, prefix) {
+            var newElement = $(selector).clone(true);
+            newElement.find(':input:not([type=button]):not([type=submit]):not([type=reset])').each(function() {
+                var name = $(this).attr('name')
+                if(name) {
+                    name = name.replace('-' + (total-1) + '-', '-' + total + '-');
+                    var id = 'id_' + name;
+                    $(this).attr({'name': name, 'id': id}).val('').removeAttr('checked');
+                }
+            });
+            newElement.find('label').each(function() {
+                var forValue = $(this).attr('for');
+                if (forValue) {
+                forValue = forValue.replace('-' + (total-1) + '-', '-' + total + '-');
+                $(this).attr({'for': forValue});
+                }
+            });
+            total++;
+            $('#id_' + prefix + '-TOTAL_FORMS').val(total);
+            $(selector).after(newElement);
+            return false;
+        }
+
+        function deleteForm(prefix, btn) {
+            if (total > 1){
+                btn.closest('.form-row').remove();
+                var forms = $('.form-row');
+                $('#id_' + prefix + '-TOTAL_FORMS').val(forms.length);
+                for (var i=0, formCount=forms.length; i<formCount; i++) {
+                    $(forms.get(i)).find(':input').each(function() {
+                        updateElementIndex(this, prefix, i);
+                    });
+                }
+                total--;
+            } else {
+                alert('Field cannot be deleted');
+            }
+            return false;
+        }
+
+        $(document).on('click', '.add-form-row', function(e){
+            e.preventDefault();
+            cloneMore('.form-row:last', 'form');
+            return false;
+        });
+        
+        $(document).on('click', '.remove-form-row', function(e){
+            e.preventDefault();
+            deleteForm('form', $(this));
+            return false;
+        });
+    </script> 
+
+{% endblock content %}
+
+
+
+

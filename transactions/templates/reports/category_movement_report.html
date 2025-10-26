@@ -1,0 +1,124 @@
+<!-- reports/category_movement_report.html -->
+
+{% extends "base.html" %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+
+
+{% block title %}
+Category Movement Report
+{% endblock title %}
+<h1>تقرير حركة الصنف</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">عرض التقرير</button>
+</form>
+
+{% if selected_category %}
+    <h3>الصنف: {{ selected_category.name }}</h3>
+
+    <h3>عمليات الوارد</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th >التاريخ</th>
+                <th>الكمية</th>
+                <th>المورد</th>
+                <th>ملاحظات</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for operation in incoming_operations %}
+            <tr>
+                <td>{{ operation.date }}</td>
+                <td>
+                    {% for item in operation.incomingitem_set.all %}
+                        {{ item.quantity }}<br>
+                    {% endfor %}
+                </td>
+                <td>{{ operation.supplier }}</td>
+                <td>{{ operation.statement }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <p>إجمالي الكمية الواردة: {{ incoming_total }}</p>
+
+    <h3>عمليات الصادر</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>التاريخ</th>
+                <th>الكمية</th>
+                <th>المحطة</th>
+                <th>ملاحظات</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for operation in outgoing_operations %}
+            <tr>
+                <td>{{ operation.date }}</td>
+                <td>
+                    {% for item in operation.outgoingitem_set.all %}
+                        {{ item.quantity }}<br>
+                    {% endfor %}
+                </td>
+                <td>{{ operation.station }}</td>
+                <td>{{ operation.statement }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <p>إجمالي الكمية الصادرة: {{ outgoing_total }}</p>
+
+    <h3>عمليات المرتجع</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>التاريخ</th>
+                <th>الكمية</th>
+                <th>السبب</th>
+                <th>ملاحظات</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for operation in return_operations %}
+            <tr>
+                <td>{{ operation.date }}</td>
+                <td>{{ operation.returnitem.quantity }}</td>
+                <td>{{ operation.reason }}</td>
+                <td>{{ operation.notes }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <p>إجمالي الكمية المرتجعة: {{ return_total }}</p>
+
+    <h3>عمليات التلف</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>التاريخ</th>
+                <th>الكمية</th>
+                <th>السبب</th>
+                <th>ملاحظات</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for operation in damage_operations %}
+            <tr>
+                <td>{{ operation.date }}</td>
+                <td>{{ operation.damageitem.quantity }}</td>
+                <td>{{ operation.reason }}</td>
+                <td>{{ operation.notes }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <p>إجمالي الكمية التالفة: {{ damage_total }}</p>
+{% endif %}
+
+{% endblock content %}

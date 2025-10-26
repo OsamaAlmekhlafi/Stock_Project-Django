@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %} Incoming Operation Detail {% endblock title %}
+
+{% block content %}
+
+<div class="container">
+    <h2 style="color: #575757; font-weight: bold;">Incoming Operation Details</h2>
+    <hr>
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Operation Information</div>
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <th>Operation ID</th>
+                    <td>{{ operation.id }}</td>
+                </tr>
+                <tr>
+                    <th>Stock</th>
+                    <td>{{ operation.stock.name }}</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>{{ operation.date }}</td>
+                </tr>
+                <tr>
+                    <th>Paper Number</th>
+                    <td>{{ operation.paper_number }}</td>
+                </tr>
+                <tr>
+                    <th>Supplier</th>
+                    <td>{{ operation.supplier }}</td>
+                </tr>
+                <tr>
+                    <th>Station</th>
+                    <td>{{ operation.station.name }}</td>
+                </tr>
+                <tr>
+                    <th>Supply Order Number</th>
+                    <td>{{ operation.supply_order_number }}</td>
+                </tr>
+                <tr>
+                    <th>Deliverer Name</th>
+                    <td>{{ operation.deliverer_name }}</td>
+                </tr>
+                <tr>
+                    <th>Deliverer ID Number</th>
+                    <td>{{ operation.deliverer_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver Name</th>
+                    <td>{{ operation.receiver_name }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver ID Number</th>
+                    <td>{{ operation.receiver_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Statement</th>
+                    <td>{{ operation.statement }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Items in Operation</div>
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in categories %}
+                <tr>
+                    <td>{{ item.category.name }}</td>
+                    <td>{{ item.quantity }}</td>
+                    <td>{{ item.notes }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+
+    <div>
+        <a href="{% url 'incoming_list' %}" class="btn btn-secondary">Back to List</a>
+        {% comment %} <a href="{% url 'edit_incoming' operation.pk %}" class="btn btn-primary">Edit Operation</a>
+        <a href="{% url 'delete_incoming' operation.pk %}" class="btn btn-danger">Delete Operation</a> {% endcomment %}
+    </div>
+</div>
+
+{% endblock content %}

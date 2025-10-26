@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %} Delete Supplier {% endblock title %}
+
+
+{% block content %}
+                
+    <form method="post">
+        
+        {% csrf_token %}
+        
+        <fieldset class="form-group">
+            <div style="color:#575757; font-style: bold; font-size: 3rem; border-bottom: 1px solid white;">{% trans "Delete Supplier"%}</div> <br>
+            <h2 style="color:#575757;">{% trans "Are you sure you want to delete the Supplier item"%} "{{ supplier.full_name | title }}"?</h2>
+        </fieldset>
+
+        <div class="form-group">  
+            <button type="submit" class="btn btn-danger">{% trans "Yes, Delete"%}</button>
+            <a href="{% url 'supplier_list' %}" class="btn btn-secondary">{% trans "Cancel"%}</a>
+        </div>
+        
+    </form>
+
+{% endblock content %}

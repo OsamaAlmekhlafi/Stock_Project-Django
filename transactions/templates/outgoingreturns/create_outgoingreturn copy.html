@@ -1,0 +1,187 @@
+{% comment %} {% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    <h2>Create Outgoing Return Operation</h2>
+    <form method="post" novalidate>
+        {% csrf_token %}
+        
+        <!-- Display form errors at the top -->
+        {% if form.errors %}
+            <div class="alert alert-danger">
+                Please correct the errors below.
+            </div>
+        {% endif %}
+
+        <!-- OutgoingReturnOperation form fields -->
+        <div class="card mb-4">
+            <div class="card-header">Operation Details</div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        {{ form.outgoing_operation.label_tag }}
+                        {{ form.outgoing_operation }}
+                        {{ form.outgoing_operation.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.return_date.label_tag }}
+                        {{ form.return_date }}
+                        {{ form.return_date.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.paper_number.label_tag }}
+                        {{ form.paper_number }}
+                        {{ form.paper_number.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.deliverer_name.label_tag }}
+                        {{ form.deliverer_name }}
+                        {{ form.deliverer_name.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.deliverer_id_number.label_tag }}
+                        {{ form.deliverer_id_number }}
+                        {{ form.deliverer_id_number.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.receiver_name.label_tag }}
+                        {{ form.receiver_name }}
+                        {{ form.receiver_name.errors }}
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        {{ form.receiver_id_number.label_tag }}
+                        {{ form.receiver_id_number }}
+                        {{ form.receiver_id_number.errors }}
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        {{ form.statement.label_tag }}
+                        {{ form.statement }}
+                        {{ form.statement.errors }}
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- OutgoingReturnedItem formset fields -->
+        <div class="card mb-4">
+            <div class="card-header">Returned Items</div>
+            <div class="card-body">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Returned Quantity</th>
+                            <th>Expected Return Date</th>
+                            <th>Actual Return Date</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for form in formset %}
+                            <tr>
+                                <td>
+                                    {{ form.category.name }}
+                                    {{ form.category.errors }}
+                                </td>
+                                <td>
+                                    {{ form.returned_quantity }}
+                                    {{ form.returned_quantity.errors }}
+                                </td>
+                                <td>
+                                    {{ form.expected_return_date }}
+                                    {{ form.expected_return_date.errors }}
+                                </td>
+                                <td>
+                                    {{ form.actual_return_date }}
+                                    {{ form.actual_return_date.errors }}
+                                </td>
+                                <td>
+                                    {{ form.notes }}
+                                    {{ form.notes.errors }}
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                <button type="button" class="btn btn-secondary" id="add-row">Add Item</button>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary">Save Operation</button>
+            <a href="{% url 'outgoingreturn_list' %}" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
+
+<!-- JavaScript to add dynamic rows (optional) -->
+<script>
+    document.getElementById("add-row").addEventListener("click", function() {
+        const newForm = document.querySelectorAll("tbody tr")[0].cloneNode(true);
+        document.querySelector("tbody").appendChild(newForm);
+    });
+</script>
+
+{% endblock %} {% endcomment %}
+
+
+{% comment %} {% extends "base.html" %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+
+    <h2>Create Outgoing Return Operation</h2>
+
+
+    
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+
+        <div class="form-group">
+            {{ form.outgoing_operation.errors }}
+            {{ form.outgoing_operation.label_tag }}
+            {{ form.outgoing_operation }}
+        </div>
+
+        <div class="form-group">
+            {{ form.outgoing_date.errors }}
+            {{ form.outgoing_date.label_tag }}
+            {{ form.outgoing_date }}
+            <input type="text" value="{{ form.outgoing_date.value }}" readonly>
+        </div>
+
+        <div class="form-group">
+            {{ form.stock.errors }}
+            {{ form.stock.label_tag }}
+            <input type="text" value="{{ form.stock.value }}" readonly>
+        </div>
+
+        <div class="form-group">
+            {{ form.beneficiar.errors }}
+            {{ form.beneficiar.label_tag }}
+            <input type="text" value="{{ form.beneficiar.value }}" readonly>
+        </div>
+
+        <div class="form-group">
+            {{ form.paper_number.errors }}
+            {{ form.paper_number.label_tag }}
+            {{ form.paper_number }}
+        </div>
+
+        <!-- Formset for Outgoing Returned Items -->
+        <h3>Returned Items</h3>
+        {{ formset.management_form }}
+        {% for item_form in formset %}
+            <div class="form-group">
+                {{ item_form.category.label_tag }} {{ item_form.category }}
+                {{ item_form.returned_quantity.label_tag }} {{ item_form.returned_quantity }}
+                {{ item_form.notes.label_tag }} {{ item_form.notes }}
+            </div>
+        {% endfor %}
+
+        <button type="submit" class="btn btn-primary">Save</button>
+    </form>
+{% endblock %} {% endcomment %}

@@ -1,0 +1,44 @@
+<!-- reports/category_stock_report.html -->
+
+{% extends "base.html" %}
+{% block content %}
+
+{% block title %}
+Category Stock Report
+{% endblock title %}
+<h1>تقرير حالة الصنف في المخازن</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">عرض التقرير</button>
+</form>
+
+{% if selected_category %}
+    <h3>الصنف: {{ selected_category.name }}</h3>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>المخزن</th>
+                <th>الوحدة</th>
+                <th>الكمية المتاحة</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for stock_item in stock_items %}
+            <tr>
+                <td>{{ stock_item.stock.name }}</td>
+                <td>{{ stock_item.unit_of_measurement }}</td>
+                <td>{{ stock_item.current_quantity }}</td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="3">لا توجد كميات متاحة لهذا الصنف في المخازن.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endif %}
+
+{% endblock content %}

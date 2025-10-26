@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% load i18n %} <!-- التأكد من تحميل مكتبة الترجمة -->
+
+{% block title %}{% trans "New Transfer Operation" %}{% endblock title %}
+
+{% block content %}
+
+<div class="container mt-4">
+    <!-- Header Section -->
+    <div class="text-center mb-4" style="background-color: #D8E1F1; padding: 10px; border-radius: 5px;">
+        <h1 class="display-4 text-primary" style="text-shadow: 2px 2px 4px rgba(45, 25, 71, 0.5); color: blue;">
+            {% trans "New Transfer Operation" %}
+        </h1>
+        <hr class="border border-light border-2 opacity-75">
+    </div>
+
+    <!-- Form Section -->
+    <form method="post" class="shadow-lg p-4 bg-white rounded">
+        {% csrf_token %}
+
+        <!-- Display non-field errors -->
+        {% if form.non_field_errors %}
+            <div class="alert alert-danger">
+                {% for error in form.non_field_errors %}
+                    {{ error }}
+                {% endfor %}
+            </div>
+        {% endif %}
+
+        <!-- Operation Details -->
+        <div class="mb-4">
+            <h4 class="text-secondary">{% trans "Operation Details" %}</h4>
+            <div class="row">
+                {% for field in form %}
+                    <div class="col-md-6 mb-3">
+                        <label for="{{ field.id_for_label }}" class="form-label">{% trans field.label %}</label>
+                        {{ field|add_class:"form-control" }}
+                        {% if field.errors %}
+                            <div class="text-danger " style="text: bold;">
+                                {% for error in field.errors %}
+                                    <small>{{ error }}</small>
+                                {% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <!-- Transfer Items Section -->
+        <div class="mb-4">
+            <h4 class="text-secondary">{% trans "Transfer Items" %}</h4>
+            {{ formset.management_form }}
+            <div id="transferreditem">
+                {% for iform in formset %}
+                    <div class="row align-items-end mb-3 form-row shadow-sm p-3 bg-light rounded">
+                        {% for field in iform %}
+                            <div class="col-md-3">
+                                <label class="form-label">{% trans field.label %}</label>
+                                {{ field|add_class:"form-control" }}
+                                {% if field.errors %}
+                                    <div class="text-danger">
+                                        {% for error in field.errors %}
+                                            <small>{{ error }}</small>
+                                        {% endfor %}
+                                    </div>
+                                {% endif %}
+                            </div>
+                        {% endfor %}
+                        <div class="col-md-1 text-end">
+                            <button class="btn btn-danger remove-form-row">-</button>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+            <div class="text-end">
+                <a href="#" class="btn btn-outline-primary add-form-row">{% trans "+ Add More" %}</a>
+            </div>
+        </div>
+
+        <!-- Submit Section -->
+        <div class="text-end">
+            <button type="submit" class="btn btn-success px-4"> <i class="fas fa-save"></i> {% trans "Save" %}</button>
+            <a href="{% url 'transfer_operation_list' %}" class="btn btn-secondary px-4"> <i class="fas fa-cancel"></i> {% trans "Cancel" %}</a>
+        </div>
+    </form>
+</div>
+
+<!-- JavaScript Section -->
+<script type="text/javascript" src="{% static 'js/jquery-3.2.1.slim.min.js' %}"></script>
+<script type="text/javascript">
+    var total = $('#id_form-TOTAL_FORMS').val();
+
+    function updateElementIndex(el, prefix, ndx) {
+        var id_regex = new RegExp('(' + prefix + '-\\d+)');
+        var replacement = prefix + '-' + ndx;
+        if ($(el).attr("for")) $(el).attr("for", $(el).attr("for").replace(id_regex, replacement));
+        if (el.id) el.id = el.id.replace(id_regex, replacement);
+        if (el.name) el.name = el.name.replace(id_regex, replacement);
+    }
+
+    function cloneMore(selector, prefix) {
+        var newElement = $(selector).clone(true);
+        newElement.find(':input:not([type=button]):not([type=submit]):not([type=reset])').each(function() {
+            var name = $(this).attr('name');
+            if (name) {
+                name = name.replace('-' + (total - 1) + '-', '-' + total + '-');
+                var id = 'id_' + name;
+                $(this).attr({ 'name': name, 'id': id }).val('').removeAttr('checked');
+            }
+        });
+        newElement.find('label').each(function() {
+            var forValue = $(this).attr('for');
+            if (forValue) {
+                forValue = forValue.replace('-' + (total - 1) + '-', '-' + total + '-');
+                $(this).attr({ 'for': forValue });
+            }
+        });
+        total++;
+        $('#id_' + prefix + '-TOTAL_FORMS').val(total);
+        $(selector).after(newElement);
+        return false;
+    }
+
+    function deleteForm(prefix, btn) {
+        if (total > 1) {
+            btn.closest('.form-row').remove();
+            var forms = $('.form-row');
+            $('#id_' + prefix + '-TOTAL_FORMS').val(forms.length);
+            for (var i = 0, formCount = forms.length; i < formCount; i++) {
+                $(forms.get(i)).find(':input').each(function() {
+                    updateElementIndex(this, prefix, i);
+                });
+            }
+            total--;
+        } else {
+            alert('Field cannot be deleted');
+        }
+        return false;
+    }
+
+    $(document).on('click', '.add-form-row', function(e) {
+        e.preventDefault();
+        cloneMore('.form-row:last', 'form');
+        return false;
+    });
+
+    $(document).on('click', '.remove-form-row', function(e) {
+        e.preventDefault();
+        deleteForm('form', $(this));
+        return false;
+    });
+</script>
+
+{% endblock content %}

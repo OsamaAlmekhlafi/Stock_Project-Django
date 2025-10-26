@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load i18n %}   
+
+
+{% block title %}
+Create Stock
+{% endblock title %}
+{% block content %}
+
+<div class="row">
+  <div class="col-md-12"> 
+    <!-- messages here -->
+    <div class="container">
+      <!-- block content -->
+      <div style="color:#575757; font-style: bold; font-size: 3rem; border-bottom: 1px solid white;">{% trans "New Stock"%}
+      </div>
+
+      <br>
+
+      <form method="post">
+        {% csrf_token %}
+        {% if form.errors %}
+          <div class="alert alert-danger">{{form.errors}}</div> 
+        {% endif %}
+
+      <div class="text-align p-4 mb-4" style="background: linear-gradient(90deg,rgb(125, 192, 216),rgb(169, 169, 202)); color: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+
+        <div class="form-group">
+          <label for="name">{% trans "Name:"%}</label>
+          {% comment %} <input type="text" class="textinput form-control"> {% endcomment %}
+          {% render_field form.name class="textinput form-control" type="text" %}
+        {% comment %} </div>
+        <div class="form-group ">
+          <label for="">Quantity:</label>
+          {% render_field form.quantity class="textinput form-control" type="number" %} {% endcomment %}
+
+        </div>
+        <div class="form-group ">
+          <label for="">{% trans "Stocker Name:"%}</label>
+          {% comment %} <input type="number" class="textinput form-control"> {% endcomment %}
+          {% render_field form.stocker_name class="textinput form-control" type="text" %}
+
+        </div>
+        <div class="form-group ">
+          <label for="">{% trans "Phone Number:"%}</label>
+          {% comment %} <input type="number" class="textinput form-control"> {% endcomment %}
+          {% comment %} {% render_field form.phone_number class="textinput form-control" type="number" %} {% endcomment %}
+          {% render_field form.phone_number class="textinput form-control" maxlength="9" pattern="[0-7]{9}" title="يجب كتابة أرقام فقط" %}
+
+        </div>
+
+
+        <br>
+
+        <div class="align-middle">
+          <button type="submit" class="btn btn-success">{% trans "Save"%}</button>
+          {% comment %} <a href="#" class="btn  btn-danger"> Delete Stock </a> {% endcomment %}
+          <button type="reset" class="btn btn-danger">{% trans "reset"%}</button>
+
+          <a href="/" class="btn btn-secondary">{% trans "Cancel"%}</a>
+        </div>
+      </div>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>
+<br>
+
+{% endblock content %}

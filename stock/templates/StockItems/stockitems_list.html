@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Stock Items{% endblock %}
+
+{% block content %}
+<br>
+
+<div style="color:#575757; font-style: bold; font-size: 3rem; border-bottom: 1px solid white;">    Stock Items List
+
+</div>
+<br>
+<div class="container">
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Stock</th>
+                <th>Category</th>
+                <th>Unit of Measurement</th>
+                <th>Initial Balance</th>
+                <th>Current Quantity</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in stockitems %}
+            <tr>
+                <td>{{ item.stock.name }}</td>
+                <td>{{ item.category.name }}</td>
+                <td>{{ item.unit_of_measurement }}</td>
+                <td>{{ item.initial_balance }}</td>
+                <td>{{ item.current_quantity }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

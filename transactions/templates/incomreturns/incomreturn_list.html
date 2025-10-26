@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% load static %}
+{% load widget_tweaks %}
+
+{% block title %} Incoming Return Operations List {% endblock title %}
+
+{% block content %}
+    
+    <div class="row" style="color: #575757; font-weight: bold; font-size: 3rem;">
+        <div class="col-md-8">Incoming Return Operations List</div>
+        <div class="col-md-4">               
+            <div style="float:right;"> 
+                <a class="btn btn-success" href="{% url 'create_incomreturn' %}">New Incoming Return Operation</a> 
+            </div>
+        </div>
+    </div>
+    
+    <br>
+
+    <table class="table table-css table-bordered table-hover"> 
+        <thead class="thead-dark align-middle">
+            <tr>
+                <th width="10%">Return Operation ID</th>
+                <th width="15%">Incoming Operation</th>
+                <th width="15%">Returned Item</th>
+                <th width="10%">Returned Quantity</th>
+                <th width="15%">Return Date</th>
+                <th width="25%">Actions</th>
+            </tr>
+        </thead>
+
+{% if return_operations %}
+
+        <tbody>
+            {% for operation in return_operations %}
+            <tr>
+                <td class="align-middle">{{ operation.id }}</td>
+                <td class="align-middle">{{ operation.incoming_operation }}</td>
+                <td class="align-middle">
+                    {% for item in operation.returned_items.all %}
+                        {{ item.category.name }}<br>
+                    {% endfor %}
+                </td>
+                <td class="align-middle">
+                    {% for item in operation.returned_items.all %}
+                        {{ item.returned_quantity }}<br>
+                    {% endfor %}
+                </td>
+                <td class="align-middle">{{ operation.return_date }}</td>
+                <td class="align-middle"> 
+                    {% comment %} <a href="{% url 'incoming-return-detail' operation.pk %}" class="btn btn-secondary btn-sm">View Details</a> {% endcomment %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+
+    </table>
+
+    <div class="align-middle">
+        {% if is_paginated %}
+
+            {% if page_obj.has_previous %}
+                <a class="btn btn-outline-info mb-4" href="?page=1">First</a>
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.previous_page_number }}">Previous</a>
+            {% endif %}
+
+            {% for num in page_obj.paginator.page_range %}
+                {% if page_obj.number == num %}
+                    <a class="btn btn-info mb-4" href="?page={{ num }}">{{ num }}</a>
+                {% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
+                    <a class="btn btn-outline-info mb-4" href="?page={{ num }}">{{ num }}</a>
+                {% endif %}
+            {% endfor %}
+
+            {% if page_obj.has_next %}
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.next_page_number }}">Next</a>
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.paginator.num_pages }}">Last</a>
+            {% endif %}
+
+        {% endif %}
+    </div>
+
+{% else %}
+
+        <tbody></tbody>
+    </table>
+
+    <br><br><br><br><br><br><br><br>
+    <div style="color: #575757; font-weight: bold; font-size: 1.5rem; text-align: center;">
+        No incoming return operations available. Please try adding some.
+    </div>
+
+{% endif %}
+
+{% endblock content %}

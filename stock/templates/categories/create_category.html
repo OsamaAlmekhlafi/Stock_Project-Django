@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load i18n%}
+
+
+{% block title %}
+Create Category
+{% endblock title %}
+{% block content %}
+
+
+<div class="row">
+  <div class="col-md-12"> 
+    <!-- messages here -->
+    <div class="container">
+      <!-- block content -->
+      <div style="color:#575757; font-style: bold; font-size: 3rem; border-bottom: 1px solid white;">{% trans "New Category"%}
+      </div>
+
+      <br>
+
+      <form method="post">
+        {% csrf_token %}
+        {% if form.errors %}
+          <p>{{form.errors}} </p>
+        {% endif %}
+
+        <div class="form-group">
+          <label for="name">{% trans "Name:"%}</label>
+          {% comment %} <input type="text" class="textinput form-control"> {% endcomment %}
+          {% render_field form.name class="textinput form-control" type="text" %}
+        </div>
+
+
+        <br>
+
+        <div class="align-middle">
+          <button type="submit" class="btn btn-success">{% trans "Save"%}</button>
+          {% comment %} <a href="#" class="btn  btn-danger"> Delete Stock </a> {% endcomment %}
+          <button type="reset" class="btn btn-danger">{% trans "reset"%}</button>
+
+          <a href="/" class="btn btn-secondary">{% trans "Cancel"%}</a>
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>
+<br>
+
+{% endblock content %}

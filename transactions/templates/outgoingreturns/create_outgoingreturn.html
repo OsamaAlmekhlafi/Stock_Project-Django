@@ -1,0 +1,147 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% load i18n %}
+
+{% block title %} New Outgoing Return Operation {% endblock title %}
+
+{% block content %}
+
+<div style="color:#575757; font-weight: bold; font-size: 3rem; border-bottom: 1px solid white;">
+    {% trans "New Outgoing Return Operation"%}
+</div>
+
+<br>
+
+<form method="post" class="panel panel-default">
+    {% csrf_token %}
+    {{ form.non_field_errors }}
+
+    {% for error in form.non_field_errors %}
+        <div class="alert alert-danger">{{ error }}</div>
+    {% endfor %}
+    
+    <!-- Return Operation Details -->
+    <div class="panel-heading panel-heading-text">{% trans "Return Operation Details"%}</div>
+    <div class="panel-body">
+        {% for field in form %}
+            <div class="form-group">
+                <label for="{{ field.id_for_label }}" class="panel-body-text">{{ field.label }}:</label>
+                {{ field }}
+                {% if field.errors %}
+                    <div class="text-danger">
+                        {% for error in field.errors %}
+                            <small>{{error}}</small>
+                        {%endfor%}
+                    </div>
+                {%endif%}
+            </div>
+        {% endfor %}
+    </div>
+
+    <br>
+
+    <!-- Returned Items -->
+    <div class="panel panel-default">
+        {{ formset.management_form }}
+        <div class="panel-heading panel-heading-text">{% trans "Returned Items"%}</div>
+        <div id="returneditem">
+            <div class="panel-body">
+                {% for iform in formset %}
+                <div class="row form-row">
+                    {% for field in iform %}
+                    <div class="form-group col-md-2.5">
+                        <label class="panel-body-text">{{ field.label }}:</label>
+                        {{ field }}
+                        {{ field.errors }}
+                    </div>
+                    {% endfor %}
+                    <div class="form-group col-md-1">
+                        <label class="panel-body-text" style="color: #000">.</label>
+                        <button class="form-control btn btn-danger remove-form-row">-</button>
+                    </div>
+                </div>
+                {% endfor %}
+                <div style="text-align: right;">
+                    <a href="#" class="add-form-row">+ Add More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <br>
+
+    <!-- Buttons -->
+    <div class="align-middle">
+        <button type="submit" class="btn btn-success">{% trans "Add Outgoing Return Operation"%}</button>
+        <a href="{% url "outgoingreturn_list" %}" class="btn btn-secondary">{% trans "Cancel"%}</a>
+    </div>
+</form>
+
+<script type="text/javascript" src="{% static 'js/jquery-3.2.1.slim.min.js' %}"></script>
+<script type="text/javascript">
+    var total = $('#id_form-TOTAL_FORMS').val();
+
+    function updateElementIndex(el, prefix, ndx) {
+        var id_regex = new RegExp('(' + prefix + '-\\d+)');
+        var replacement = prefix + '-' + ndx;
+        if ($(el).attr("for")) $(el).attr("for", $(el).attr("for").replace(id_regex, replacement));
+        if (el.id) el.id = el.id.replace(id_regex, replacement);
+        if (el.name) el.name = el.name.replace(id_regex, replacement);
+    }
+
+    function cloneMore(selector, prefix) {
+        var newElement = $(selector).clone(true);
+        newElement.find(':input:not([type=button]):not([type=submit]):not([type=reset])').each(function() {
+            var name = $(this).attr('name');
+            if (name) {
+                name = name.replace('-' + (total - 1) + '-', '-' + total + '-');
+                var id = 'id_' + name;
+                $(this).attr({ 'name': name, 'id': id }).val('').removeAttr('checked');
+            }
+        });
+        newElement.find('label').each(function() {
+            var forValue = $(this).attr('for');
+            if (forValue) {
+                forValue = forValue.replace('-' + (total - 1) + '-', '-' + total + '-');
+                $(this).attr({ 'for': forValue });
+            }
+        });
+        total++;
+        $('#id_' + prefix + '-TOTAL_FORMS').val(total);
+        $(selector).after(newElement);
+        return false ;
+    }
+
+    function deleteForm(prefix, btn) {
+        if (total > 1) {
+            btn.closest('.form-row').remove();
+            var forms = $('.form-row');
+            $('#id_' + prefix + '-TOTAL_FORMS').val(forms.length);
+            for (var i = 0, formCount = forms.length; i < formCount; i++) {
+                $(forms.get(i)).find(':input').each(function() {
+                    updateElementIndex(this, prefix, i);
+                });
+            }
+            total--;
+        } else {
+            alert('Field cannot be deleted');
+        }
+        return false;
+    }
+
+    $(document).on('click', '.add-form-row', function(e) {
+        e.preventDefault();
+        cloneMore('.form-row:last', 'form');
+        return false;
+    });
+
+    $(document).on('click', '.remove-form-row', function(e) {
+        e.preventDefault();
+        deleteForm('form', $(this));
+        return false;
+    });
+</script>
+
+{% endblock content %}

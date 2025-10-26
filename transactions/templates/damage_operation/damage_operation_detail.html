@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %} Damage Operation Detail {% endblock title %}
+
+{% block content %}
+
+<div class="container">
+    <h2 style="color: #575757; font-weight: bold;">Damage Operation Details</h2>
+    <hr>
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Operation Information</div>
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <th>Operation ID</th>
+                    <td>{{ damage.id }}</td>
+                </tr>
+                <tr>
+                    <th>Stock</th>
+                    <td>{{ damage.stock.name }}</td>
+                </tr>
+                <tr>
+                    <th>Date</th>
+                    <td>{{ damage.date }}</td>
+                </tr>
+                <tr>
+                    <th>Paper Number</th>
+                    <td>{{ damage.paper_number }}</td>
+                </tr>
+        
+                <tr>
+                    <th>Deliverer Name</th>
+                    <td>{{ damage.deliverer_name }}</td>
+                </tr>
+                <tr>
+                    <th>Deliverer ID Number</th>
+                    <td>{{ damage.deliverer_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver Name</th>
+                    <td>{{ damage.receiver_name }}</td>
+                </tr>
+                <tr>
+                    <th>Receiver ID Number</th>
+                    <td>{{ damage.receiver_id_number }}</td>
+                </tr>
+                <tr>
+                    <th>Statement</th>
+                    <td>{{ damage.statement }}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+
+    <div class="panel panel-default">
+        <div class="panel-heading">Items in Operation</div>
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Reason</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in damage_items %}
+                <tr>
+                    <td>{{ item.category.name }}</td>
+                    <td>{{ item.damage_quantity }}</td>
+                    <td>{{ item.reason }}</td>
+                    <td>{{ item.notes }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <br>
+
+
+    <div>
+        <a href="{% url 'damage_operation_list' %}" class="btn btn-secondary">Back to List</a>
+        {% comment %} <a href="{% url 'edit_incoming' operation.pk %}" class="btn btn-primary">Edit Operation</a>
+        <a href="{% url 'delete_incoming' operation.pk %}" class="btn btn-danger">Delete Operation</a> {% endcomment %}
+    </div>
+</div>
+
+{% endblock content %}

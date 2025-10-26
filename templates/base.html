@@ -1,0 +1,372 @@
+{% load static %}
+{% load i18n %}
+<!DOCTYPE html>
+{% comment %} <html lang="en"> {% endcomment %}
+
+
+
+<head>
+
+  <header>
+    <div id="logo-container">
+      <br>
+        <!-- إضافة اللوجو -->
+        <img src="{% static 'images/image.png' %}" alt="Logo" id="logo">
+    </div>
+  </header>
+
+  <!-- Required meta8 tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" type="text/css" href="{% static 'bootstrap/bootstrap.min.css' %}">
+
+  <!-- font awesome cdn -->
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+    integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+
+  <!-- Main CSS, then Sidebar CSS and Dialog Box CSS -->
+  <link rel="stylesheet" type="text/css" href="{% static 'css/main.css' %}">
+  <link rel="stylesheet" type="text/css" href="{% static 'css/sidebar.css' %}">
+  <link rel="stylesheet" type="text/css" href="{% static 'css/dialogbox.css' %}">
+  <link rel="stylesheet" type="text/css" href="{% static 'css/rtl.css' %}">
+  {% comment %} <link rel="stylesheet" type="text/css" href="{% static 'css/styles.css' %}"> {% endcomment %}
+
+  <title>FSS - {% block title %}{% endblock title %}</title>
+
+
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_CODE == 'ar' %}rtl{% else %}ltr{% endif %}">
+
+<link rel="stylesheet" href="{% static 'css/sidebar.css' %}">
+{% if LANGUAGE_CODE == 'ar' %}
+    <link rel="stylesheet" href="{% static 'css/rtl.css' %}">
+{% endif %}
+
+
+
+
+</head>
+<!-- Log on to codeastro.com for more projects -->
+
+<body>
+
+  <!-- Dialog Box CSS  -->
+  <div id="dialogoverlay"></div>
+  <div id="dialogbox">
+    <div class="align-middle">
+      <div id="dialogboxhead"></div>
+      <div id="dialogboxbody"></div>
+      <div id="dialogboxfoot"></div>
+    </div>
+  </div>
+
+  <main id="wrapper">
+      {% comment %} my content {% endcomment %}
+
+    <nav id="sidebar">
+
+      <div class="sidebar-header">
+        <a class="navbar-brand titlefont mr-4" href="#">
+          <h3>FSS-Osama </h3>
+        </a>
+      </div>
+
+      <ul class="list-unstyled sidebar-components">
+        
+      {% if request.user.is_authenticated %}
+
+      {% comment %} <div class="profile-container text-center" style="background-color: #2c3e50; color: white; padding: 15px; border-radius: 10px;">
+        <img src="{{ user.profile_picture.url }}" alt="Profile Picture" class="rounded-circle mb-2" style="width: 80px; height: 80px; object-fit: cover; border: 2px solid #ffffff;">
+        <h5>{{ user.username }}</h5>
+        <p class="text-success">Online <span style="color: green;">&#x1F7E2;</span></p>
+      </div> {% endcomment %}
+      {% comment %} <div class="profile-container text-center">
+        <!-- Profile picture image-->
+        <img class="img-account-profile rounded-circle mb-1" src="{% if profile.img %}{{profile.img.url}} {% else %} {% endif %}" style="width: 80px; height: 80px; object-fit: cover; border: 2px solid #ffffff;"> {% endcomment %}
+        <!-- Profile picture help block-->
+        <!-- Profile picture upload button-->
+      </div>
+    
+      <li>
+        <a class="sidebar-text sidebar-button" href="{% url 'profile' user.pk  %}"><i class="fas fa-user"></i>
+          {% trans "Profile" %} </a>
+          
+      </li>
+
+        <li>
+          <a class="sidebar-text sidebar-button" href="{% url "home" %}"><i class="fas fa-home"></i> {% trans "Home" %}</a>
+        </li>
+     
+     
+        <li>
+          <a href="#inventorySubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-boxes"></i> {% trans "Inventory" %}</a>
+          <ul class="collapse list-unstyled" id="inventorySubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_stock" %}"><i class="fas fa-dot-circle"></i> {% trans "Add New" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "stock_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Inventory List" %}</a> </li>
+          </ul>
+        </li>
+        {% comment %} <li>
+          <a href="#purchaseSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-cash-register"></i>
+            Ingoing</a>
+          <ul class="collapse list-unstyled" id="purchaseSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="#"><i class="fas fa-dot-circle"></i> New
+              ingoing Stock</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="#"><i class="fas fa-dot-circle"></i>
+              ingoing List</a> </li>
+          </ul>
+        </li> {% endcomment %}
+        <li>
+          <a href="#stockitemSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-cash-register"></i>
+            {% trans "StockItems" %}</a>
+          <ul class="collapse ------list-unstyled" id="stockitemSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_stockitems" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New StockItem" %} </a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "stockitem_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "StockItems List" %}</a> </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#categorySubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-tags"></i>
+            {% trans "Categorie" %}</a>
+          <ul class="collapse list-unstyled" id="categorySubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_category" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Category" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "category_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Categories List" %}</a> </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#stationSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-gas-pump"></i>
+            {% trans "Stations" %}</a>
+          <ul class="collapse list-unstyled" id="stationSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_station" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Station" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "station_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Stations List" %}</a> </li>
+          </ul>
+        </li>
+  
+        <li>
+          <a href="#supplierSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-people-carry"></i>
+            {% trans "Suppliers" %}</a>
+          <ul class="collapse list-unstyled" id="supplierSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_supplier" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Supplier" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "supplier_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Suppliers List" %}</a> </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#beneficiarSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-users"></i>
+            {% trans "Beneficiars" %}</a>
+          <ul class="collapse list-unstyled" id="beneficiarSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_beneficiar" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Beneficiar" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "beneficiar_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Beneficiars List" %}</a> </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#incomingoperationSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-arrow-left"></i>
+            {% trans "Incoming Operation" %}</a>
+          <ul class="collapse list-unstyled" id="incomingoperationSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_incoming" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Incoming Operation" %}</a> </li>
+            {% comment %} <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "incoming_item_form" %}"><i class="fas fa-dot-circle"></i> 
+                New Incoming Operation Item</a> </li> {% endcomment %}
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "incoming_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Incoming Operation List" %}</a> </li>
+          </ul>
+        </li>
+
+        <li>
+            <a href="#outgoingoperationSubmenu" data-toggle="collapse"
+              class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-arrow-right"></i>
+              {% trans "Outgoing Operation" %}</a>
+          <ul class="collapse list-unstyled" id="outgoingoperationSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_outgoing" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Outgoing Operation" %}</a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "outgoing-list" %}"><i class="fas fa-dot-circle"></i>
+                  {% trans "Outgoings List" %}</a> </li>
+          </ul>       
+        </li>
+        
+        <li>
+            <a href="#reportsSubmenu" data-toggle="collapse"
+              class="dropdown-toggle sidebar-text right-arrow sidebar-button">
+              <i class="fas fa-book"></i> {% trans "Reports" %}
+            </a>
+            
+            <ul class="collapse list-unstyled" id="reportsSubmenu">
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'stock_movement_report'  %}"><i class="fas fa-dot-circle"></i>
+                  {% trans " reports Stock movement" %} </a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'stock_status_report'  %}"><i class="fas fa-dot-circle"></i>
+                  reports Stock Status </a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'category_movement_report'  %}"><i class="fas fa-dot-circle"></i>
+                  reports Category Movement </a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'category_stock_report'  %}"><i class="fas fa-dot-circle"></i>
+                  reports Category Status in Stocks </a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'outgoing_beneficiar_report'  %}"><i class="fas fa-dot-circle"></i>
+                  reports OutgoingBy Beneficiar </a> </li>
+                <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'incomingbysupplier_station_report'  %}"><i class="fas fa-dot-circle"></i>
+                  reports IncomingBy Supplier </a> </li>
+             </ul>
+            
+        </li>
+
+        <li>
+          <a href="#incomingreturnoperationSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-undo"></i>
+            {% trans "Incoming Return Operation" %}</a>
+          <ul class="collapse list-unstyled" id="incomingreturnoperationSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'create_incomreturn' %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Incoming Return Operation" %}</a> </li>
+            {% comment %} <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "incoming_item_form" %}"><i class="fas fa-dot-circle"></i> 
+                New Incoming Operation Item</a> </li> {% endcomment %}
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "incomreturn_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Incoming Return List" %}</a> </li>
+          </ul>
+        </li>
+        
+        <li>
+          <a href="#outgoingreturnoperationSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-redo"></i>
+            {% trans "Outgoing Return Operation" %}</a>
+          <ul class="collapse list-unstyled" id="outgoingreturnoperationSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url 'create_outgoing_return' user.id %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Outgoing Return Operation" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "outgoingreturn_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Outgoing Return List" %}</a> </li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="#transferSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-exchange-alt"></i>
+            {% trans "Transfer Operations" %}</a>
+          <ul class="collapse list-unstyled" id="transferSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_stock_transfer_operation" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Stock Transfer" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "transfer_operation_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Stock Transfer List" %}</a> </li>
+          </ul>
+        </li>
+        <li>
+          <a href="#damageSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-trash-alt"></i>
+            {% trans " Damages" %}</a>
+          <ul class="collapse list-unstyled" id="damageSubmenu">
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "create_damage_operation" %}"><i class="fas fa-dot-circle"></i> 
+              {% trans "New Damage Operation" %}</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "damage_operation_list" %}"><i class="fas fa-dot-circle"></i>
+              {% trans "Damage Operations List" %}</a> </li>
+          </ul>
+        </li>
+        </li>
+        <li>
+          <a class="sidebar-text sidebar-button" href="{% url "about" %}"><i class="fas fa-info-circle"></i> {% trans "About" %}</a>
+        </li><!-- Log on to codeastro.com for more projects -->
+
+        <li class="bottomleft">
+          <a href="#UserSubmenu" data-toggle="collapse"
+            class="dropdown-toggle sidebar-text right-arrow sidebar-button"><i class="fas fa-user-circle"></i> Admin</a>
+          <ul class="collapse list-unstyled" id="UserSubmenu">
+            {% if request.user.is_superuser %}
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "admin:index" %}"><i
+                  class="fas fa-dot-circle"></i> Admin Page</a> </li>
+            {% endif %}
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="{% url "logout" %}"><i class="fas fa-dot-circle"></i>
+                {% trans "Logout"%}</a> </li>
+        {% comment %} {% else %}
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="#"><i class="fas fa-dot-circle"></i>
+                login</a> </li>
+            <li> <a class="sidebar-text sidebar-subitem sidebar-button" href="#"><i class="fas fa-dot-circle"></i>
+                register</a> </li> {% endcomment %}
+          </ul>
+        </li>
+        {% endif %}
+
+      </ul>
+    </nav>
+
+
+
+    <div id="content">
+
+      <div class="row">
+        <div class="col-md-12">
+          <!-- messages here -->
+          {% if messages %}
+            {% for message in messages %}
+             <div class="alert alert-{{message.tags}}"> {{message}} </div> 
+            {% endfor %}
+          {% endif %}
+        <div class="container">
+          <!-- block content -->
+          {% block content %}{% endblock content %}
+
+          <!-- Loading Chart JS -->
+          <script src="{% static './js/Chart.min.js' %}"></script>
+          <script>
+            Chart.defaults.global.defaultFontColor = '#3c3c3c';
+
+            //configuration for the bar graph
+            var barConfig = {
+              type: 'bar',
+              data: {
+                datasets: [{
+                  backgroundColor: '#3c6',
+                  label: 'Stock in Inventory',
+                  data: [15, 20, 30, 40,50,60,70,80,90],
+                }],
+                labels: ['name', 'name2', 'name3', 'name4','name5','name6','name7','name8','name9']
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+              },
+            };
+
+
+            //runs all charts on loading the webpage
+            window.onload = function () {
+              var ctx = document.getElementById('bar-graph').getContext('2d');
+              window.BarStock = new Chart(ctx, barConfig);
+            };
+
+            
+          </script>
+
+
+        </div>
+
+      </div>
+    </div>
+    <br>
+
+    </div>
+
+  </main>
+  <!-- Log on to codeastro.com for more projects -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="{% static 'bootstrap/jquery-3.3.1.slim.min.js' %}"></script>
+  <script src="{% static 'bootstrap/popper.min.js' %}"></script>
+  <script src="{% static 'bootstrap/bootstrap.min.js' %}"></script>
+  <script type="text/javascript" src="{% static 'js/dialogbox.js' %}"></script>
+{% comment %} <footer>
+  Osama
+</footer>  {% endcomment %}
+
+</body>
+
+</html>

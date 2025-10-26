@@ -1,0 +1,3459 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-02-14 23:52+0300\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
+"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\forms.py:9
+#: .\Inventory_venv\Lib\site-packages\admin_material\forms.py:36
+msgid "Password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\forms.py:13
+msgid "Password Confirmation"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\actions.html:18
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\actions.html:18
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\actions.html:4
+msgid "Run the selected action"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\actions.html:19
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\actions.html:4
+msgid "Go"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\actions.html:29
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\actions.html:11
+msgid "Click here to select the objects across all pages"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\actions.html:29
+#, python-format
+msgid ""
+"\n"
+"                            Select all %(total_count)s %(module_name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\actions.html:32
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\actions.html:12
+msgid "Clear selection"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\add_form.html:10
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\auth\user\add_form.html:8
+msgid ""
+"First, enter a username and password. Then, you'll be able to edit more user "
+"options."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\add_form.html:12
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\auth\user\add_form.html:10
+msgid "Enter a username and password."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\change_password.html:40
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:15
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\base.html:32
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:135
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:57
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:103
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:62
+msgid "Change password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\change_password.html:54
+#, python-format
+msgid ""
+"\n"
+"                            Enter a new password for the user\n"
+"                            <strong>%(username)s</strong>.\n"
+"                        "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\change_password.html:90
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_form.html:68
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\registration\password_change_form.html:48
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:46
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:35
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:54
+msgid "Change my password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\change_password.html:105
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\login.html:98
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list.html:15
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\login.html:7
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\registration\password_change_form.html:15
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:27
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:190
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:222
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:230
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:227
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:221
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\login.html:31
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:40
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\login.html:9
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:21
+msgid "Please correct the error below."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\auth\user\change_password.html:107
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\login.html:100
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_form.html:82
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list.html:15
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\login.html:7
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\registration\password_change_form.html:15
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:27
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:190
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:222
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:230
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:227
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:221
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\login.html:31
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:42
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\login.html:10
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:21
+msgid "Please correct the errors below."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_form.html:44
+#, python-format
+msgid ""
+"Add\n"
+"                                %(name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_form.html:62
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_list_object_tools.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:159
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:159
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:160
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:160
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\change_list.html:15
+#, python-format
+msgid "Add %(name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_form_object_tools.html:8
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\object_history.html:36
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:171
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:15
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\revision_form.html:11
+msgid "History"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_form_object_tools.html:13
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\stacked.html:32
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\tabular.html:64
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:172
+msgid "View on site"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_list.html:111
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:188
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:188
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:175
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:175
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\change_list.html:10
+msgid "Filter"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_list_results.html:22
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list_results.html:17
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_results.html:20
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\change_list_results.html:17
+msgid "Remove from sorting"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_list_results.html:24
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list_results.html:18
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_results.html:19
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\change_list_results.html:18
+#, python-format
+msgid "Sorting priority: %(priority_number)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\change_list_results.html:26
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list_results.html:19
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_results.html:18
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\change_list_results.html:19
+msgid "Toggle sorting"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:38
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:31
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:499
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:19
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\submit_line.html:8
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:26
+msgid "Delete"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:54
+#, python-format
+msgid ""
+"\n"
+"                                    Deleting the %(object_name)s "
+"'%(escaped_object)s' would result in deleting\n"
+"                                    related objects, but your account "
+"doesn't have permission to delete the\n"
+"                                    following types of objects:\n"
+"                                "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:72
+#, python-format
+msgid ""
+"\n"
+"                                    Deleting the %(object_name)s ' "
+"%(escaped_object)s' would require deleting\n"
+"                                    the following protected related "
+"objects:\n"
+"                                "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:89
+#, python-format
+msgid ""
+"\n"
+"                                    Are you sure you want to delete the "
+"%(object_name)s \"%(escaped_object)s\"?\n"
+"                                    All of the following related items will "
+"be deleted:\n"
+"                                "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:103
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:103
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:26
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:27
+msgid "Objects"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:124
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:122
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:33
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:38
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:59
+msgid "Yes, I'm sure"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_confirmation.html:126
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:124
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:34
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:39
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:55
+msgid "No, take me back"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:38
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:16
+msgid "Delete multiple objects"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:54
+#, python-format
+msgid ""
+"\n"
+"                                        Deleting the selected "
+"%(objects_name)s would result in deleting related\n"
+"                                        objects, but your account doesn't "
+"have permission to delete the following\n"
+"                                        types of objects:\n"
+"                                    "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:72
+#, python-format
+msgid ""
+"\n"
+"                                        Deleting the selected "
+"%(objects_name)s would require deleting the\n"
+"                                        following protected related "
+"objects:\n"
+"                                    "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\delete_selected_confirmation.html:89
+#, python-format
+msgid ""
+"\n"
+"                                        Are you sure you want to delete the "
+"selected %(objects_name)s? All of the\n"
+"                                        following objects and their related "
+"items will be deleted:\n"
+"                                    "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\stacked.html:29
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\tabular.html:60
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:463
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:26
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:78
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:10
+msgid "Change"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\stacked.html:29
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\tabular.html:60
+msgid "View"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\edit_inline\tabular.html:37
+msgid "Delete?"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\filter.html:9
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\filter.html:13
+#, python-format
+msgid " By %(filter_title)s "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\includes\object_delete_summary.html:5
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\includes\object_delete_summary.html:3
+msgid "Summary"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\index.html:418
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:154
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\modules.py:295
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:69
+msgid "Recent actions"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\index.html:421
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:71
+msgid "My actions"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\index.html:447
+msgid "Unknown content"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\index.html:455
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:74
+msgid "None available"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\invalid_setup.html:35
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\invalid_setup.html:56
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\invalid_setup.html:16
+msgid ""
+"Something's wrong with your database installation. Make sure the appropriate "
+"database tables have been created, and make sure the database is readable by "
+"the appropriate user."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\object_history.html:53
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:27
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\object_history.html:14
+msgid "User"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\object_history.html:54
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:28
+msgid "Action"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\object_history.html:55
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:26
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\object_history.html:13
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_list.html:22
+msgid "Date/time"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\object_history.html:71
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:42
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\object_history.html:36
+msgid ""
+"This object doesn't have a change history. It probably wasn't added via this "
+"admin site."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\pagination.html:35
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\search_form.html:36
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\search_form.html:22
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:31
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:44
+#: .\Inventory_venv\Lib\site-packages\suit\templates\suit\search_form.html:21
+msgid "Show all"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\pagination.html:51
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:10
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:4
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:249
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:257
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:254
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:248
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\change_list.html:108
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\submit_line.html:11
+#: .\stock\templates\beneficiars\create_beneficiar.html:48
+#: .\stock\templates\categories\create_category.html:39
+#: .\stock\templates\create_stock.html:61
+#: .\stock\templates\stations\create_station.html:43
+#: .\stock\templates\suppliers\create_supplier.html:47
+#: .\transactions\templates\damage_operation\create_damage_operation.html:86
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:86
+msgid "Save"
+msgstr "حفظ"
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\search_form.html:20
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\search_form.html:16
+#: .\Inventory_venv\Lib\site-packages\suit\templates\suit\search_form.html:15
+#: .\stock\templates\inventory.html:36
+msgid "Search"
+msgstr "بحث"
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\search_form.html:26
+#, python-format
+msgid ""
+"\n"
+"                                    %(counter)s result\n"
+"                                "
+msgid_plural ""
+"\n"
+"                                    %(counter)s results\n"
+"                                "
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\search_form.html:32
+#, python-format
+msgid ""
+"\n"
+"                                    %(full_result_count)s total\n"
+"                                "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:14
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\submit_line.html:14
+msgid "Save as new"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:18
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:10
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\submit_line.html:17
+msgid "Save and add another"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:22
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\submit_line.html:20
+msgid "Save and continue editing"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:22
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:11
+msgid "Save and view"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\admin\submit_line.html:26
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\submit_line.html:12
+msgid "Close"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\includes\sidebar.html:76
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:87
+msgid "Dashboard"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\logged_out.html:14
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\login.html:47
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\login.html:26
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\login.html:67
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_complete.html:17
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\login.html:51
+msgid "Log in"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\logged_out.html:15
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\logged_out.html:32
+msgid "Thanks for spending some quality time with the Web site today."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\logged_out.html:19
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\logged_out.html:16
+msgid "Log in again"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:12
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\base.html:28
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:124
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:9
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:57
+msgid "Documentation"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:16
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\base.html:34
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:137
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:110
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:65
+msgid "Log out"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:33
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_form.html:22
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:15
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_done.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:7
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:8
+msgid "Password change"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:47
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_done.html:61
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_done.html:16
+msgid "Your password was changed."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\admin_material\templates\registration\password_change_form.html:37
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\registration\password_change_form.html:20
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:18
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:26
+msgid ""
+"Please enter your old password, for security's sake, and then enter your new "
+"password twice so we can verify you typed it in correctly."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\_termui_impl.py:518
+#, python-brace-format
+msgid "{editor}: Editing failed"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\_termui_impl.py:522
+#, python-brace-format
+msgid "{editor}: Editing failed: {e}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1120
+msgid "Aborted!"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1309
+#: .\Inventory_venv\Lib\site-packages\click\decorators.py:559
+msgid "Show this message and exit."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1340
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1370
+#, python-brace-format
+msgid "(Deprecated) {text}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1387
+msgid "Options"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1413
+#, python-brace-format
+msgid "Got unexpected extra argument ({args})"
+msgid_plural "Got unexpected extra arguments ({args})"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1429
+msgid "DeprecationWarning: The command {name!r} is deprecated."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1636
+msgid "Commands"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1668
+msgid "Missing command."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:1746
+msgid "No such command {name!r}."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2310
+msgid "Value must be an iterable."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2331
+#, python-brace-format
+msgid "Takes {nargs} values but 1 was given."
+msgid_plural "Takes {nargs} values but {len} were given."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2778
+#, python-brace-format
+msgid "env var: {var}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2808
+msgid "(dynamic)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2821
+#, python-brace-format
+msgid "default: {default}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\core.py:2834
+msgid "required"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\decorators.py:465
+#, python-format
+msgid "%(prog)s, version %(version)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\decorators.py:528
+msgid "Show the version and exit."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:44
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:80
+#, python-brace-format
+msgid "Error: {message}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:72
+#, python-brace-format
+msgid "Try '{command} {option}' for help."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:121
+#, python-brace-format
+msgid "Invalid value: {message}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:123
+#, python-brace-format
+msgid "Invalid value for {param_hint}: {message}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:179
+msgid "Missing argument"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:181
+msgid "Missing option"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:183
+msgid "Missing parameter"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:185
+#, python-brace-format
+msgid "Missing {param_type}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:192
+#, python-brace-format
+msgid "Missing parameter: {param_name}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:212
+#, python-brace-format
+msgid "No such option: {name}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:224
+#, python-brace-format
+msgid "Did you mean {possibility}?"
+msgid_plural "(Possible options: {possibilities})"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:262
+msgid "unknown error"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\exceptions.py:269
+msgid "Could not open file {filename!r}: {message}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\formatting.py:156
+msgid "Usage:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\parser.py:231
+msgid "Argument {name!r} takes {nargs} values."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\parser.py:413
+msgid "Option {name!r} does not take a value."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\parser.py:474
+msgid "Option {name!r} requires an argument."
+msgid_plural "Option {name!r} requires {nargs} arguments."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\shell_completion.py:319
+msgid "Shell completion is not supported for Bash versions older than 4.4."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\shell_completion.py:326
+msgid "Couldn't detect Bash version, shell completion is not supported."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:158
+msgid "Repeat for confirmation"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:174
+msgid "Error: The value you entered was invalid."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:176
+#, python-brace-format
+msgid "Error: {e.message}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:187
+msgid "Error: The two entered values do not match."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:243
+msgid "Error: invalid input"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\termui.py:773
+msgid "Press any key to continue..."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:266
+#, python-brace-format
+msgid ""
+"Choose from:\n"
+"\t{choices}"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:298
+msgid "{value!r} is not {choice}."
+msgid_plural "{value!r} is not one of {choices}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:392
+msgid "{value!r} does not match the format {format}."
+msgid_plural "{value!r} does not match the formats {formats}."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:414
+msgid "{value!r} is not a valid {number_type}."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:470
+#, python-brace-format
+msgid "{value} is not in the range {range}."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:611
+msgid "{value!r} is not a valid boolean."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:635
+msgid "{value!r} is not a valid UUID."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:822
+msgid "file"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:824
+msgid "directory"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:826
+msgid "path"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:877
+msgid "{name} {filename!r} does not exist."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:886
+msgid "{name} {filename!r} is a file."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:894
+#, python-brace-format
+msgid "{name} '{filename}' is a directory."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:903
+msgid "{name} {filename!r} is not readable."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:912
+msgid "{name} {filename!r} is not writable."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:921
+msgid "{name} {filename!r} is not executable."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\click\types.py:988
+#, python-brace-format
+msgid "{len_type} values are required, but {len_value} was given."
+msgid_plural "{len_type} values are required, but {len_value} were given."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\contrib\messages\apps.py:16
+msgid "Messages"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\contrib\sitemaps\apps.py:8
+msgid "Site Maps"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\contrib\staticfiles\apps.py:9
+msgid "Static Files"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\contrib\syndication\apps.py:7
+msgid "Syndication"
+msgstr ""
+
+#. Translators: String used to replace omitted page numbers in elided page
+#. range generated by paginators, e.g. [1, 2, '…', 5, 6, 7, '…', 9, 10].
+#: .\Inventory_venv\Lib\site-packages\django\core\paginator.py:30
+msgid "…"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\paginator.py:32
+msgid "That page number is not an integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\paginator.py:33
+msgid "That page number is less than 1"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\paginator.py:34
+msgid "That page contains no results"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:22
+msgid "Enter a valid value."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:70
+msgid "Enter a valid domain name."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:152
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:768
+msgid "Enter a valid URL."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:213
+msgid "Enter a valid integer."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:224
+msgid "Enter a valid email address."
+msgstr ""
+
+#. Translators: "letters" means latin letters: a-z and A-Z.
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:307
+msgid ""
+"Enter a valid “slug” consisting of letters, numbers, underscores or hyphens."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:315
+msgid ""
+"Enter a valid “slug” consisting of Unicode letters, numbers, underscores, or "
+"hyphens."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:327
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:336
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:350
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2215
+#, python-format
+msgid "Enter a valid %(protocol)s address."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:329
+msgid "IPv4"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:338
+#: .\Inventory_venv\Lib\site-packages\django\utils\ipv6.py:30
+msgid "IPv6"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:352
+msgid "IPv4 or IPv6"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:393
+msgid "Enter only digits separated by commas."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:399
+#, python-format
+msgid "Ensure this value is %(limit_value)s (it is %(show_value)s)."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:434
+#, python-format
+msgid "Ensure this value is less than or equal to %(limit_value)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:443
+#, python-format
+msgid "Ensure this value is greater than or equal to %(limit_value)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:452
+#, python-format
+msgid "Ensure this value is a multiple of step size %(limit_value)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:459
+#, python-format
+msgid ""
+"Ensure this value is a multiple of step size %(limit_value)s, starting from "
+"%(offset)s, e.g. %(offset)s, %(valid_value1)s, %(valid_value2)s, and so on."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:491
+#, python-format
+msgid ""
+"Ensure this value has at least %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at least %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:509
+#, python-format
+msgid ""
+"Ensure this value has at most %(limit_value)d character (it has "
+"%(show_value)d)."
+msgid_plural ""
+"Ensure this value has at most %(limit_value)d characters (it has "
+"%(show_value)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:532
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:359
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:398
+msgid "Enter a number."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:534
+#, python-format
+msgid "Ensure that there are no more than %(max)s digit in total."
+msgid_plural "Ensure that there are no more than %(max)s digits in total."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:539
+#, python-format
+msgid "Ensure that there are no more than %(max)s decimal place."
+msgid_plural "Ensure that there are no more than %(max)s decimal places."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:544
+#, python-format
+msgid ""
+"Ensure that there are no more than %(max)s digit before the decimal point."
+msgid_plural ""
+"Ensure that there are no more than %(max)s digits before the decimal point."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:615
+#, python-format
+msgid ""
+"File extension “%(extension)s” is not allowed. Allowed extensions are: "
+"%(allowed_extensions)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\core\validators.py:677
+msgid "Null characters are not allowed."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\base.py:1571
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:908
+msgid "and"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\base.py:1573
+#, python-format
+msgid "%(model_name)s with this %(field_labels)s already exists."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\constraints.py:22
+#, python-format
+msgid "Constraint “%(name)s” is violated."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:134
+#, python-format
+msgid "Value %(value)r is not a valid choice."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:135
+msgid "This field cannot be null."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:136
+msgid "This field cannot be blank."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:137
+#, python-format
+msgid "%(model_name)s with this %(field_label)s already exists."
+msgstr ""
+
+#. Translators: The 'lookup_type' is one of 'date', 'year' or
+#. 'month'. Eg: "Title must be unique for pub_date year"
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:141
+#, python-format
+msgid ""
+"%(field_label)s must be unique for %(date_field_label)s %(lookup_type)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:180
+#, python-format
+msgid "Field of type: %(field_type)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1156
+#, python-format
+msgid "“%(value)s” value must be either True or False."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1157
+#, python-format
+msgid "“%(value)s” value must be either True, False, or None."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1159
+msgid "Boolean (Either True or False)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1209
+#, python-format
+msgid "String (up to %(max_length)s)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1211
+msgid "String (unlimited)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1320
+msgid "Comma-separated integers"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1421
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid date format. It must be in YYYY-MM-DD "
+"format."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1425
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1560
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD) but it is an invalid "
+"date."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1429
+msgid "Date (without time)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1556
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in YYYY-MM-DD "
+"HH:MM[:ss[.uuuuuu]][TZ] format."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1564
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (YYYY-MM-DD HH:MM[:ss[.uuuuuu]]"
+"[TZ]) but it is an invalid date/time."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1569
+msgid "Date (with time)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1696
+#, python-format
+msgid "“%(value)s” value must be a decimal number."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1698
+msgid "Decimal number"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1859
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in [DD] "
+"[[HH:]MM:]ss[.uuuuuu] format."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1863
+msgid "Duration"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1915
+msgid "Email address"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:1940
+msgid "File path"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2018
+#, python-format
+msgid "“%(value)s” value must be a float."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2020
+msgid "Floating point number"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2060
+#, python-format
+msgid "“%(value)s” value must be an integer."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2062
+msgid "Integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2158
+msgid "Big (8 byte) integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2175
+msgid "Small integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2183
+msgid "IPv4 address"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2214
+msgid "IP address"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2305
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2306
+#, python-format
+msgid "“%(value)s” value must be either None, True or False."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2308
+msgid "Boolean (Either True, False or None)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2359
+msgid "Positive big integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2374
+msgid "Positive integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2389
+msgid "Positive small integer"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2405
+#, python-format
+msgid "Slug (up to %(max_length)s)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2441
+msgid "Text"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2521
+#, python-format
+msgid ""
+"“%(value)s” value has an invalid format. It must be in HH:MM[:ss[.uuuuuu]] "
+"format."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2525
+#, python-format
+msgid ""
+"“%(value)s” value has the correct format (HH:MM[:ss[.uuuuuu]]) but it is an "
+"invalid time."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2529
+msgid "Time"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2637
+msgid "URL"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2661
+msgid "Raw binary data"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2726
+#, python-format
+msgid "“%(value)s” is not a valid UUID."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\__init__.py:2728
+msgid "Universally unique identifier"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\files.py:244
+msgid "File"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\files.py:420
+msgid "Image"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\json.py:24
+msgid "A JSON object"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\json.py:26
+msgid "Value must be valid JSON."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:932
+#, python-format
+msgid "%(model)s instance with %(field)s %(value)r does not exist."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:934
+msgid "Foreign Key (type determined by related field)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:1228
+msgid "One-to-one relationship"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:1285
+#, python-format
+msgid "%(from)s-%(to)s relationship"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:1287
+#, python-format
+msgid "%(from)s-%(to)s relationships"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\db\models\fields\related.py:1335
+msgid "Many-to-many relationship"
+msgstr ""
+
+#. Translators: If found as last label character, these punctuation
+#. characters will prevent the default label_suffix to be appended to the label
+#: .\Inventory_venv\Lib\site-packages\django\forms\boundfield.py:185
+msgid ":?.!"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:95
+msgid "This field is required."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:308
+msgid "Enter a whole number."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:479
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1260
+msgid "Enter a valid date."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:502
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1261
+msgid "Enter a valid time."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:529
+msgid "Enter a valid date/time."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:563
+msgid "Enter a valid duration."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:564
+#, python-brace-format
+msgid "The number of days must be between {min_days} and {max_days}."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:633
+msgid "No file was submitted. Check the encoding type on the form."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:634
+msgid "No file was submitted."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:635
+msgid "The submitted file is empty."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:637
+#, python-format
+msgid "Ensure this filename has at most %(max)d character (it has %(length)d)."
+msgid_plural ""
+"Ensure this filename has at most %(max)d characters (it has %(length)d)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:642
+msgid "Please either submit a file or check the clear checkbox, not both."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:710
+msgid ""
+"Upload a valid image. The file you uploaded was either not an image or a "
+"corrupted image."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:882
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:968
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:1592
+#, python-format
+msgid "Select a valid choice. %(value)s is not one of the available choices."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:970
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1089
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:1590
+msgid "Enter a list of values."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1090
+msgid "Enter a complete value."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1329
+msgid "Enter a valid UUID."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\fields.py:1359
+msgid "Enter a valid JSON."
+msgstr ""
+
+#. Translators: This is the default suffix added to form field labels
+#: .\Inventory_venv\Lib\site-packages\django\forms\forms.py:94
+msgid ":"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\forms.py:230
+#, python-format
+msgid "(Hidden field %(name)s) %(error)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:61
+#, python-format
+msgid ""
+"ManagementForm data is missing or has been tampered with. Missing fields: "
+"%(field_names)s. You may need to file a bug report if the issue persists."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:65
+#, python-format
+msgid "Please submit at most %(num)d form."
+msgid_plural "Please submit at most %(num)d forms."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:70
+#, python-format
+msgid "Please submit at least %(num)d form."
+msgid_plural "Please submit at least %(num)d forms."
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:484
+#: .\Inventory_venv\Lib\site-packages\django\forms\formsets.py:491
+msgid "Order"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:901
+#, python-format
+msgid "Please correct the duplicate data for %(field)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:906
+#, python-format
+msgid "Please correct the duplicate data for %(field)s, which must be unique."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:913
+#, python-format
+msgid ""
+"Please correct the duplicate data for %(field_name)s which must be unique "
+"for the %(lookup)s in %(date_field)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:922
+msgid "Please correct the duplicate values below."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:1359
+msgid "The inline value did not match the parent instance."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:1450
+msgid "Select a valid choice. That choice is not one of the available choices."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\models.py:1594
+#, python-format
+msgid "“%(pk)s” is not a valid value."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\utils.py:227
+#, python-format
+msgid ""
+"%(datetime)s couldn’t be interpreted in time zone %(current_timezone)s; it "
+"may be ambiguous or it may not exist."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:461
+msgid "Clear"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:462
+msgid "Currently"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:800
+msgid "Unknown"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:801
+msgid "Yes"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\forms\widgets.py:802
+msgid "No"
+msgstr ""
+
+#. Translators: Please do not add spaces around commas.
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:873
+msgid "yes,no,maybe"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:903
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:920
+#, python-format
+msgid "%(size)d byte"
+msgid_plural "%(size)d bytes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:922
+#, python-format
+msgid "%s KB"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:924
+#, python-format
+msgid "%s MB"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:926
+#, python-format
+msgid "%s GB"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:928
+#, python-format
+msgid "%s TB"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\template\defaultfilters.py:930
+#, python-format
+msgid "%s PB"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:74
+msgid "p.m."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:75
+msgid "a.m."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:80
+msgid "PM"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:81
+msgid "AM"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:153
+msgid "midnight"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dateformat.py:155
+msgid "noon"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:7
+msgid "Monday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:8
+msgid "Tuesday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:9
+msgid "Wednesday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:10
+msgid "Thursday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:11
+msgid "Friday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:12
+msgid "Saturday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:13
+msgid "Sunday"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:16
+msgid "Mon"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:17
+msgid "Tue"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:18
+msgid "Wed"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:19
+msgid "Thu"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:20
+msgid "Fri"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:21
+msgid "Sat"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:22
+msgid "Sun"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:25
+msgid "January"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:26
+msgid "February"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:27
+msgid "March"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:28
+msgid "April"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:29
+msgid "May"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:30
+msgid "June"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:31
+msgid "July"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:32
+msgid "August"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:33
+msgid "September"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:34
+msgid "October"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:35
+msgid "November"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:36
+msgid "December"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:39
+msgid "jan"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:40
+msgid "feb"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:41
+msgid "mar"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:42
+msgid "apr"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:43
+msgid "may"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:44
+msgid "jun"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:45
+msgid "jul"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:46
+msgid "aug"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:47
+msgid "sep"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:48
+msgid "oct"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:49
+msgid "nov"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:50
+msgid "dec"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:53
+msgctxt "abbrev. month"
+msgid "Jan."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:54
+msgctxt "abbrev. month"
+msgid "Feb."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:55
+msgctxt "abbrev. month"
+msgid "March"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:56
+msgctxt "abbrev. month"
+msgid "April"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:57
+msgctxt "abbrev. month"
+msgid "May"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:58
+msgctxt "abbrev. month"
+msgid "June"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:59
+msgctxt "abbrev. month"
+msgid "July"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:60
+msgctxt "abbrev. month"
+msgid "Aug."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:61
+msgctxt "abbrev. month"
+msgid "Sept."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:62
+msgctxt "abbrev. month"
+msgid "Oct."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:63
+msgctxt "abbrev. month"
+msgid "Nov."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:64
+msgctxt "abbrev. month"
+msgid "Dec."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:67
+msgctxt "alt. month"
+msgid "January"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:68
+msgctxt "alt. month"
+msgid "February"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:69
+msgctxt "alt. month"
+msgid "March"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:70
+msgctxt "alt. month"
+msgid "April"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:71
+msgctxt "alt. month"
+msgid "May"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:72
+msgctxt "alt. month"
+msgid "June"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:73
+msgctxt "alt. month"
+msgid "July"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:74
+msgctxt "alt. month"
+msgid "August"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:75
+msgctxt "alt. month"
+msgid "September"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:76
+msgctxt "alt. month"
+msgid "October"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:77
+msgctxt "alt. month"
+msgid "November"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\dates.py:78
+msgctxt "alt. month"
+msgid "December"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\ipv6.py:8
+msgid "This is not a valid IPv6 address."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\text.py:75
+#, python-format
+msgctxt "String to return when truncating text"
+msgid "%(truncated_text)s…"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\text.py:286
+msgid "or"
+msgstr ""
+
+#. Translators: This string is used as a separator between list elements
+#: .\Inventory_venv\Lib\site-packages\django\utils\text.py:305
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:135
+msgid ", "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:8
+#, python-format
+msgid "%(num)d year"
+msgid_plural "%(num)d years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:9
+#, python-format
+msgid "%(num)d month"
+msgid_plural "%(num)d months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:10
+#, python-format
+msgid "%(num)d week"
+msgid_plural "%(num)d weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:11
+#, python-format
+msgid "%(num)d day"
+msgid_plural "%(num)d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:12
+#, python-format
+msgid "%(num)d hour"
+msgid_plural "%(num)d hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\utils\timesince.py:13
+#, python-format
+msgid "%(num)d minute"
+msgid_plural "%(num)d minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:29
+msgid "Forbidden"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:30
+msgid "CSRF verification failed. Request aborted."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:34
+msgid ""
+"You are seeing this message because this HTTPS site requires a “Referer "
+"header” to be sent by your web browser, but none was sent. This header is "
+"required for security reasons, to ensure that your browser is not being "
+"hijacked by third parties."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:40
+msgid ""
+"If you have configured your browser to disable “Referer” headers, please re-"
+"enable them, at least for this site, or for HTTPS connections, or for “same-"
+"origin” requests."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:45
+msgid ""
+"If you are using the <meta name=\"referrer\" content=\"no-referrer\"> tag or "
+"including the “Referrer-Policy: no-referrer” header, please remove them. The "
+"CSRF protection requires the “Referer” header to do strict referer checking. "
+"If you’re concerned about privacy, use alternatives like <a "
+"rel=\"noreferrer\" …> for links to third-party sites."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:54
+msgid ""
+"You are seeing this message because this site requires a CSRF cookie when "
+"submitting forms. This cookie is required for security reasons, to ensure "
+"that your browser is not being hijacked by third parties."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:60
+msgid ""
+"If you have configured your browser to disable cookies, please re-enable "
+"them, at least for this site, or for “same-origin” requests."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\csrf.py:66
+msgid "More information is available with DEBUG=True."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:44
+msgid "No year specified"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:64
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:115
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:214
+msgid "Date out of range"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:94
+msgid "No month specified"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:147
+msgid "No day specified"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:194
+msgid "No week specified"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:349
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:380
+#, python-format
+msgid "No %(verbose_name_plural)s available"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:652
+#, python-format
+msgid ""
+"Future %(verbose_name_plural)s not available because "
+"%(class_name)s.allow_future is False."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\dates.py:692
+#, python-format
+msgid "Invalid date string “%(datestr)s” given format “%(format)s”"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\detail.py:56
+#, python-format
+msgid "No %(verbose_name)s found matching the query"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\list.py:70
+msgid "Page is not “last”, nor can it be converted to an int."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\list.py:77
+#, python-format
+msgid "Invalid page (%(page_number)s): %(message)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\generic\list.py:169
+#, python-format
+msgid "Empty list and “%(class_name)s.allow_empty” is False."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\static.py:49
+msgid "Directory indexes are not allowed here."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\static.py:51
+#, python-format
+msgid "“%(path)s” does not exist"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\static.py:68
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\directory_index.html:8
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\directory_index.html:11
+#, python-format
+msgid "Index of %(directory)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:7
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:204
+msgid "The install worked successfully! Congratulations!"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:206
+#, python-format
+msgid ""
+"View <a href=\"https://docs.djangoproject.com/en/%(version)s/releases/\" "
+"target=\"_blank\" rel=\"noopener\">release notes</a> for Django %(version)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:208
+#, python-format
+msgid ""
+"You are seeing this page because <a href=\"https://docs.djangoproject.com/en/"
+"%(version)s/ref/settings/#debug\" target=\"_blank\" "
+"rel=\"noopener\">DEBUG=True</a> is in your settings file and you have not "
+"configured any URLs."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:217
+msgid "Django Documentation"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:218
+msgid "Topics, references, &amp; how-to’s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:226
+msgid "Tutorial: A Polling App"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:227
+msgid "Get started with Django"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:235
+msgid "Django Community"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django\views\templates\default_urlconf.html:236
+msgid "Connect, get help, or contribute"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\actions.html:18
+msgid "GO"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\base.html:18
+msgid "Welcome,"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\base.html:23
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:119
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:50
+msgid "View site"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\change_list.html:48
+msgid "Filters"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:10
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:29
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would result in deleting "
+"related objects, but your account doesn't have permission to delete the "
+"following types of objects:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:17
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:37
+#, python-format
+msgid ""
+"Deleting the %(object_name)s '%(escaped_object)s' would require deleting the "
+"following protected related objects:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_confirmation.html:24
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:47
+#, python-format
+msgid ""
+"Are you sure you want to delete the %(object_name)s \"%(escaped_object)s\"? "
+"All of the following related items will be deleted:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:26
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would result in deleting related "
+"objects, but your account doesn't have permission to delete the following "
+"types of objects:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:18
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:34
+#, python-format
+msgid ""
+"Deleting the selected %(objects_name)s would require deleting the following "
+"protected related objects:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\delete_selected_confirmation.html:25
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:44
+#, python-format
+msgid ""
+"Are you sure you want to delete the selected %(objects_name)s? All of the "
+"following objects and their related items will be deleted:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\index.html:22
+#, python-format
+msgid "Models in the %(name)s application"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\index.html:40
+msgid "You don't have permission to view or edit anything."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\login.html:23
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\login.html:26
+#, python-format
+msgid ""
+"You are authenticated as %(username)s, but are not authorized to access this "
+"page. Would you like to login to a different account?"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\login.html:43
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\login.html:60
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\login.html:47
+msgid "Forgotten your password or username?"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\search_form.html:22
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\related.py:257
+#, python-format
+msgid "%(counter)s result"
+msgid_plural "%(counter)s results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\admin\search_form.html:22
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:14
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:16
+#, python-format
+msgid "%(full_result_count)s total"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\django_admin_material\sidebar.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\templates\admin\index.html:25
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\500.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\app_index.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:142
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:153
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list.html:141
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:141
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:142
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_sidebar.html:142
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\change_list.html:72
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:13
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:13
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:18
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\invalid_setup.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:8
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\index.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\missing_docutils.html:8
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\model_detail.html:20
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\model_index.html:23
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\template_filter_index.html:25
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\template_tag_index.html:27
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\view_detail.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\view_index.html:23
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\grp_doc\basic_page_structure.html:132
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\grp_doc\context_navigation.html:55
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_done.html:6
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:6
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_form.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_list.html:6
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\revision_form.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:24
+#: .\Inventory_venv\Lib\site-packages\suit\menu.py:111
+#: .\Inventory_venv\Lib\site-packages\suit\templates\registration\password_change_form.html:7
+#: .\templates\base.html:103
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#: .\Inventory_venv\Lib\site-packages\django_admin_material\templates\django_admin_material\sidebar.html:12
+msgid "Apps"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:131
+msgid "Quick links"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:134
+msgid "Return to site"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:143
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\modules.py:216
+msgid "Applications"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:149
+msgid "Administration"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:158
+msgid "Latest Django News"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:165
+msgid "Support"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:168
+msgid "Django documentation"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:174
+msgid "Django \"django-users\" mailing list"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\dashboards.py:180
+msgid "Django irc channel"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\modules.py:184
+msgid "Links"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\modules.py:356
+msgid "RSS Feed"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\templates\grappelli\dashboard\modules\app_list.html:19
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\templates\grappelli\dashboard\modules\model_list.html:9
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\app_index.html:30
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:159
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:44
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:18
+msgid "Add"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\dashboard\templates\grappelli\dashboard\modules\recent_actions.html:18
+msgid "None Available"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\404.html:7
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\404.html:11
+msgid "Page not found"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\404.html:12
+msgid "We're sorry, but the requested page could not be found."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\500.html:10
+msgid "Server error"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\500.html:15
+msgid "Server error (500)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\500.html:19
+msgid "Server Error <em>(500)</em>"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\500.html:20
+msgid ""
+"There's been an error. It's been reported to the site administrators via e-"
+"mail and should be fixed shortly. Thanks for your patience."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\actions.html:11
+#, python-format
+msgid "Select all %(total_count)s %(module_name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\app_index.html:13
+#, python-format
+msgid "<li>%(name)s</li>"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\app_index.html:37
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:52
+msgid "You don´t have permission to edit anything."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:24
+#, python-format
+msgid "Enter a new password for the user <strong>%(username)s</strong>."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:34
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:30
+msgid "New password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:46
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:37
+msgid "Password (again)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\auth\user\change_password.html:50
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:29
+msgid "Enter the same password as above, for verification."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\base.html:82
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:18
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:104
+msgid "Django administration"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:143
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:9
+msgid "Open All Items"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_form.html:144
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:10
+msgid "Close All Items"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:195
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:179
+msgid "Apply"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm.html:196
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\change_list_filter_confirm_sidebar.html:180
+#: .\transactions\templates\incoperations\create_incoming4.html:137
+msgid "Reset"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\includes\results_list.html:8
+#: .\stock\templates\stations\create_station.html:28
+msgid "Name"
+msgstr "الاسم"
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\includes\results_list.html:13
+msgid "Default"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\includes\results_list.html:18
+msgid "Value"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\includes\results_list.html:23
+msgid "Is modified"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\constance\includes\results_list.html:67
+msgid "Reset to default"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:12
+msgid "Export selection as CSV"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:31
+msgid "Export following fields:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:34
+msgid "Select all"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:54
+msgid "Back"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\csv_export_selected_confirmation.html:55
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\import_export\change_list_export_item.html:4
+msgid "Export"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_confirmation.html:56
+msgid "Yes, I’m sure"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\delete_selected_confirmation.html:58
+#: .\stock\templates\beneficiars\create_beneficiar.html:53
+#: .\stock\templates\beneficiars\delete_beneficiar.html:20
+#: .\stock\templates\categories\create_category.html:44
+#: .\stock\templates\create_stock.html:66
+#: .\stock\templates\stations\create_station.html:48
+#: .\stock\templates\suppliers\create_supplier.html:52
+#: .\stock\templates\suppliers\delete_supplier.html:20
+#: .\transactions\templates\damage_operation\create_damage_operation.html:87
+#: .\transactions\templates\incoperations\create_incoming4.html:138
+#: .\transactions\templates\outgoingreturns\create_outgoingreturn.html:78
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:112
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:87
+msgid "Cancel"
+msgstr "الغاء"
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:60
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:108
+msgid "Add Item"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:29
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:81
+msgid "View on Site"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:31
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:83
+msgid "Move Item"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:35
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:40
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:87
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:92
+msgid "Delete Item"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\stacked.html:58
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:106
+#, python-format
+msgid "Add another %(verbose_name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\edit_inline\tabular.html:9
+msgid "Add Another"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\filter.html:4
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\filter_listing.html:3
+#, python-format
+msgid "%(filter_title)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\import_export\change_list_import_item.html:4
+msgid "Import"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\index.html:57
+msgid "Custom Views"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\object_history.html:34
+msgid "DATETIME_FORMAT"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\pagination.html:22
+#, python-format
+msgid ""
+"\n"
+"                        %(counter)s result\n"
+"                    "
+msgid_plural ""
+"\n"
+"                        %(counter)s results\n"
+"                    "
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\popup_response.html:3
+msgid "Popup closing..."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\related_widget_wrapper.html:24
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\widgets\related_widget_wrapper.html:18
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:16
+#, python-format
+msgid "Add another %(model)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\widgets\related_widget_wrapper.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:8
+#, python-format
+msgid "Change selected %(model)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin\widgets\related_widget_wrapper.html:25
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\related_widget_wrapper.html:24
+#, python-format
+msgid "Delete selected %(model)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:10
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:16
+msgid "Bookmarklets"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:13
+msgid "Documentation bookmarklets"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:18
+msgid ""
+"\n"
+"            <p>To install bookmarklets, drag the link to your bookmarks\n"
+"    toolbar, or right-click the link and add it to your bookmarks. Now you "
+"can\n"
+"    select the bookmarklet from any page in the site.  Note that some of "
+"these\n"
+"    bookmarklets require you to be viewing the site from a computer "
+"designated\n"
+"    as \"internal\" (talk to your system administrator if you aren't sure "
+"if\n"
+"    your computer is \"internal\").</p>\n"
+"        "
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:27
+msgid "Documentation for this page"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:28
+msgid ""
+"Jumps you from any page to the documentation for the view that generates "
+"that page."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:31
+msgid "Show object ID"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:32
+msgid ""
+"Shows the content-type and unique ID for pages that represent a single "
+"object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:35
+msgid "Edit this object (current window)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:36
+msgid "Jumps to the admin page for pages that represent a single object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:39
+msgid "Edit this object (new window)"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\bookmarklets.html:40
+msgid "As above, but opens the admin page in a new window."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\view_index.html:43
+msgid "Empty namespace"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\admin_doc\view_index.html:57
+msgid "Views by empty namespace"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_change_form.html:23
+msgid "Old password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_complete.html:16
+msgid "Your password has been set. You may go ahead and log in now."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:18
+msgid ""
+"Please enter your new password twice so we can verify you typed it in "
+"correctly."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:21
+msgid "New password:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:26
+msgid "Confirm password:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_confirm.html:47
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used. Please request a new password reset."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_done.html:5
+msgid "Password reset successful"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_done.html:16
+msgid ""
+"We've emailed you instructions for setting your password, if an account "
+"exists with the email you entered. You should receive them shortly."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_done.html:17
+msgid ""
+"If you don't receive an email, please make sure you've entered the address "
+"you registered with, and check your spam folder."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_email.html:2
+#, python-format
+msgid ""
+"You're receiving this email because you requested a password reset for your "
+"user account at %(site_name)s."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_email.html:4
+msgid "Please go to the following page and choose a new password:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_email.html:8
+msgid "Your username, in case you've forgotten:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_email.html:10
+msgid "Thanks for using our site!"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_email.html:12
+#, python-format
+msgid "The %(site_name)s team"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_form.html:5
+msgid "Password reset"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_form.html:17
+msgid ""
+"Forgotten your password? Enter your email address below, and we'll email "
+"instructions for setting a new one."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_form.html:20
+msgid "Email address:"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\registration\password_reset_form.html:28
+msgid "Reset my password"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\change_list.html:6
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_form.html:10
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_list.html:9
+#, python-format
+msgid "Recover deleted %(name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\object_history.html:7
+msgid ""
+"Choose a date from the list below to revert to a previous version of this "
+"object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\object_history.html:15
+msgid "Comment"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_form.html:20
+msgid "Press the save button below to recover this version of the object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_list.html:16
+msgid ""
+"Choose a date from the list below to recover a deleted version of an object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\recover_list.html:36
+msgid "There are no deleted objects to recover."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\revision_form.html:12
+#, python-format
+msgid "Revert %(verbose_name)s"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\reversion\revision_form.html:21
+msgid "Press the save button below to revert to this version of the object."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\change_list.html:7
+msgid "Dump data"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\change_list.html:11
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:6
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:25
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:35
+msgid "Load data"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:46
+msgid ""
+"Existing items with same <strong>primary key</strong> will be overwritten."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templates\smuggler\load_data_form.html:53
+msgid "Load"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\templatetags\grp_tags.py:63
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:13
+msgid "Django site admin"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\tests\test_switch.py:101
+#: .\Inventory_venv\Lib\site-packages\grappelli\tests\test_switch.py:160
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\switch.py:44
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\switch.py:55
+msgid "Permission denied."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\tests\test_switch.py:144
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\switch.py:47
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\switch.py:58
+#, python-format
+msgid "%(name)s object with primary key %(key)r does not exist."
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\related.py:127
+#: .\Inventory_venv\Lib\site-packages\grappelli\views\related.py:157
+msgid "?"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\admin_filters.py:6
+msgid "Is present"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\admin_filters.py:7
+msgid "Is Null"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\admin_filters.py:21
+msgid "All"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\templates\admin\base.html:19
+msgid "Admin"
+msgstr ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\templates\suit\search_form.html:17
+#, python-format
+msgid ""
+"%(counter)s result\n"
+"                        "
+msgid_plural "%(counter)s results"
+msgstr[0] ""
+msgstr[1] ""
+
+#: .\Inventory_venv\Lib\site-packages\suit\templates\suit\search_form.html:20
+#, python-format
+msgid ""
+"%(full_result_count)s total\n"
+"                        "
+msgstr ""
+
+#: .\accounts\templates\profile.html:25
+msgid "Profile Picture"
+msgstr "صورة الملف الشخصي"
+
+#: .\accounts\templates\profile.html:40
+msgid "Account Details"
+msgstr "تعديل التفاصيل"
+
+#: .\accounts\templates\profile.html:45
+msgid "Username (how your name will appear to other users on the site)"
+msgstr "المستخدم(هذا الاسم يظهر لباقي المستخدمين على الموقع)"
+
+#: .\accounts\templates\profile.html:50
+msgid "Age"
+msgstr "العمر"
+
+#: .\accounts\templates\profile.html:56
+msgid "BIO"
+msgstr "ملخص البروفايل"
+
+#: .\accounts\templates\profile.html:61
+msgid "Save Changes"
+msgstr "حفظ التغييرات"
+
+#: .\accounts\templates\profile.html:62
+msgid "Back to Home"
+msgstr "العودة الى الصفحة الرئيسية"
+
+#: .\accounts\views.py:12
+msgid "You are already logged in."
+msgstr "لقد سجلت سابقا"
+
+#: .\accounts\views.py:24
+msgid "Make user successfully.."
+msgstr "تم إنشاء المستخدم بنجاح."
+
+#: .\accounts\views.py:45
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Login Successfully! Welcome to our website {username}, This Message From "
+#| "Developer [Osama Alhadad]"
+msgid ""
+"Login Successfully! Welcome to our website {request.user.username}, This "
+"Message From Developer [Osama Alhadad]"
+msgstr ""
+"تم تسجيل الدخول بنجاح! أهلا بك في موقعنا المحترم، هذه الرسالة مقدمة اليك من "
+"المطور [أسامة الحداد]"
+
+#: .\accounts\views.py:56
+msgid "LoggedOut Successfully..."
+msgstr "لقد تم تسجيل الخروج من الموقع بنجاح"
+
+#: .\accounts\views.py:69
+msgid "Password Changed Successfully"
+msgstr "تم تغيير كلمة المرور بنجاح."
+
+#: .\accounts\views.py:88
+msgid "Profile Updated  Successfully..!"
+msgstr "تم تعديل البروفايل الشخصي بنجاح."
+
+#: .\home\templates\home.html:25
+msgid "Welcome!"
+msgstr "مرحبا"
+
+#: .\home\templates\home.html:83
+msgid "Welcome 🙆‍♂️,"
+msgstr "مرحبا بك، مستخدم "
+
+#: .\home\templates\home.html:95 .\templates\base.html:190
+#: .\transactions\templates\incoperations\create_incoming.html:12
+#: .\transactions\templates\incoperations\create_incoming4.html:9
+#: .\transactions\templates\incoperations\create_incoming4.html:13
+msgid "New Incoming Operation"
+msgstr "اضافة عملية وارد"
+
+#: .\home\templates\home.html:98 .\templates\base.html:205
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:11
+#: .\transactions\templates\outoperations\create_outgoing.html:12
+msgid "New Outgoing Operation"
+msgstr "اضافة عملية صادر"
+
+#: .\home\templates\home.html:108
+msgid "Recent Outgoing"
+msgstr ""
+
+#: .\home\templates\home.html:120
+msgid "Recent Incoming"
+msgstr ""
+
+#: .\stock\models.py:30
+#: .\transactions\templates\incoperations\create_incoming4.html:111
+#: .\transactions\templates\outoperations\create_outgoing.html:90
+msgid "Category"
+msgstr "الصنف"
+
+#: .\stock\models.py:31
+msgid "Categories"
+msgstr "الاصناف"
+
+#: .\stock\templates\beneficiars\create_beneficiar.html:16
+#: .\templates\base.html:179
+msgid "New Beneficiar"
+msgstr "اضافة مستفيد"
+
+#: .\stock\templates\beneficiars\create_beneficiar.html:28
+msgid "Full Name:"
+msgstr "الاسم الكامل"
+
+#: .\stock\templates\beneficiars\create_beneficiar.html:35
+#: .\stock\templates\create_stock.html:48
+msgid "Phone Number:"
+msgstr "رقم الهاتف:"
+
+#: .\stock\templates\beneficiars\create_beneficiar.html:51
+#: .\stock\templates\categories\create_category.html:42
+#: .\stock\templates\create_stock.html:64
+#: .\stock\templates\stations\create_station.html:46
+#: .\stock\templates\suppliers\create_supplier.html:50
+msgid "reset"
+msgstr "تهيئة"
+
+#: .\stock\templates\beneficiars\delete_beneficiar.html:14
+#, fuzzy
+#| msgid "New Beneficiar"
+msgid "Delete Beneficiar"
+msgstr "اضافة مستفيد"
+
+#: .\stock\templates\beneficiars\delete_beneficiar.html:15
+msgid "Are you sure you want to delete the Beneficiar item"
+msgstr "هل أنت متاكد بحذف هذا المستفيد"
+
+#: .\stock\templates\beneficiars\delete_beneficiar.html:19
+#: .\stock\templates\suppliers\delete_supplier.html:19
+msgid "Yes, Delete"
+msgstr "نعم، احذف عاااااااااره"
+
+#: .\stock\templates\categories\create_category.html:17
+#: .\templates\base.html:145
+msgid "New Category"
+msgstr "اضافة صنف"
+
+#: .\stock\templates\categories\create_category.html:29
+#: .\stock\templates\create_stock.html:29
+msgid "Name:"
+msgstr "اسم المخزن:"
+
+#: .\stock\templates\create_stock.html:16
+msgid "New Stock"
+msgstr "مخزن جديد"
+
+#: .\stock\templates\create_stock.html:41
+msgid "Stocker Name:"
+msgstr "امين المخزن:"
+
+#: .\stock\templates\inventory.html:16 .\templates\base.html:113
+msgid "Inventory List"
+msgstr "قائمة المخزن"
+
+#: .\stock\templates\inventory.html:18
+msgid "Add New Stock"
+msgstr "مخزن جديد"
+
+#: .\stock\templates\inventory.html:45
+msgid "ID"
+msgstr "رقم المخزن"
+
+#: .\stock\templates\inventory.html:46
+msgid "Stock Name"
+msgstr "اسم المخزن:"
+
+#: .\stock\templates\inventory.html:47
+msgid "Ameen Stock"
+msgstr "أمين المخزن"
+
+#: .\stock\templates\inventory.html:48
+msgid "Phone Number Stock"
+msgstr "رقم الهاتف:"
+
+#: .\stock\templates\inventory.html:49
+msgid "Created AT"
+msgstr "انشأ بتاريخ"
+
+#: .\stock\templates\inventory.html:50
+msgid "Actions"
+msgstr "الشفافية"
+
+#: .\stock\templates\inventory.html:70
+msgid "Edit Details"
+msgstr "تعديل التفاصيل"
+
+#: .\stock\templates\inventory.html:71
+msgid "Delete Stock"
+msgstr "حذف المخزن"
+
+#: .\stock\templates\stations\create_station.html:6
+msgid "Create Station"
+msgstr "اضافة محطة"
+
+#: .\stock\templates\stations\create_station.html:16 .\templates\base.html:156
+msgid "New Station"
+msgstr "اضافة محطة"
+
+#: .\stock\templates\stations\create_station.html:33
+msgid "Address"
+msgstr "عنوان المحطة"
+
+#: .\stock\templates\suppliers\create_supplier.html:5
+msgid "Create Supplier"
+msgstr "اضافة مورد"
+
+#: .\stock\templates\suppliers\create_supplier.html:15
+#: .\templates\base.html:168
+msgid "New Supplier"
+msgstr "اضافة مورد"
+
+#: .\stock\templates\suppliers\create_supplier.html:27
+msgid "Full Name"
+msgstr "الاسم الكامل"
+
+#: .\stock\templates\suppliers\create_supplier.html:34
+msgid "Phone Number"
+msgstr "رقم الهاتف:"
+
+#: .\stock\templates\suppliers\delete_supplier.html:14
+#, fuzzy
+#| msgid "Create Supplier"
+msgid "Delete Supplier"
+msgstr "اضافة مورد"
+
+#: .\stock\templates\suppliers\delete_supplier.html:15
+msgid "Are you sure you want to delete the Supplier item"
+msgstr "هل أنت متاكد بحذف هذا المورد؟"
+
+#: .\stock\views.py:39
+msgid "Stock has been created successfully"
+msgstr "تم إنشاء المخزن بنجاح."
+
+#: .\stock\views.py:53
+msgid "Stock has been updated successfully"
+msgstr "تم تعديل المخزن بنجاح."
+
+#: .\stock\views.py:79
+msgid "Stock has been deleted successfully"
+msgstr "تم حذف المخزن بنجاح."
+
+#: .\stock\views.py:90
+msgid "Cannot delete the stock as it has associated items."
+msgstr "لا يمكن حذف هذا المخزن لانه مرتبط بعنصر او عملية أخرى"
+
+#: .\stock\views.py:150
+msgid "Category has been created successfully"
+msgstr "تم إنشاء الصنف بنجاح."
+
+#: .\stock\views.py:163
+msgid "Category has been deleted successfully"
+msgstr "تم حذف الصنف بنجاح."
+
+#: .\stock\views.py:174
+msgid "Cannot delete the category as it has associated items."
+msgstr "لا يمكن حذف هذا الصنف لانه مرتبط بعنصر او عملية أخرى"
+
+#: .\stock\views.py:190
+msgid "Station has been created successfully"
+msgstr "تم إنشاء المحطة  بنجاح."
+
+#: .\stock\views.py:203
+msgid "Station has been deleted successfully"
+msgstr "تم حذف المحطة بنجاح."
+
+#: .\stock\views.py:214
+msgid "Cannot delete the station as it has associated items."
+msgstr "لا يمكن حذف هذا العنصر لانه مرتبط بعنصر او عملية أخرى"
+
+#: .\stock\views.py:230
+msgid "Suppliers has been created successfully"
+msgstr "تم إنشاء المورد بنجاح."
+
+#: .\stock\views.py:241
+msgid "Supplier has been deleted successfully"
+msgstr "تم حذف المورد بنجاح."
+
+#: .\stock\views.py:252
+msgid "Cannot delete the supplier as it has associated items or operations."
+msgstr "لا يمكن حذف هذا المورد لانه مرتبط بعنصر او عملية أخرى"
+
+#: .\stock\views.py:268
+msgid "Beneficiars has been created successfully"
+msgstr "تم إنشاء المستفيد بنجاح."
+
+#: .\stock\views.py:281
+msgid "Beneficiar has been deleted successfully"
+msgstr "تم حذف المستفيد بنجاح."
+
+#: .\stock\views.py:292
+msgid "Cannot delete the beneficiar as it has associated items or operations."
+msgstr "لا يمكن حذف هذا المستفيد لانه مرتبط بعنصر او عملية أخرى"
+
+#: .\stocksystem\settings.py:145
+msgid "Arabic"
+msgstr "العربية"
+
+#: .\stocksystem\settings.py:146
+msgid "English"
+msgstr "الانجليزية"
+
+#: .\templates\base.html:98
+msgid "Profile"
+msgstr "الملف الشخصي"
+
+#: .\templates\base.html:109
+msgid "Inventory"
+msgstr "المخزن"
+
+#: .\templates\base.html:111
+msgid "Add New"
+msgstr "اضافة مخزن"
+
+#: .\templates\base.html:131
+msgid "StockItems"
+msgstr "اصناف المخزن"
+
+#: .\templates\base.html:134
+msgid "New StockItem"
+msgstr "اضافة صنف لمخزن"
+
+#: .\templates\base.html:136
+msgid "StockItems List"
+msgstr "قائمة أصناف المخازن"
+
+#: .\templates\base.html:142
+msgid "Categorie"
+msgstr "الاصناف"
+
+#: .\templates\base.html:147
+msgid "Categories List"
+msgstr "قائمة  الاصناف"
+
+#: .\templates\base.html:153
+msgid "Stations"
+msgstr "المحطات"
+
+#: .\templates\base.html:158
+msgid "Stations List"
+msgstr "قائمة المحطات"
+
+#: .\templates\base.html:165
+msgid "Suppliers"
+msgstr "الموردين"
+
+#: .\templates\base.html:170
+msgid "Suppliers List"
+msgstr "قائمة الموردين"
+
+#: .\templates\base.html:176
+msgid "Beneficiars"
+msgstr "المستفيدين"
+
+#: .\templates\base.html:181
+msgid "Beneficiars List"
+msgstr "قائمة المستفيدين"
+
+#: .\templates\base.html:187
+msgid "Incoming Operation"
+msgstr "عملية وارد"
+
+#: .\templates\base.html:195
+msgid "Incoming Operation List"
+msgstr "قائمة عمليات الوارد"
+
+#: .\templates\base.html:202
+msgid "Outgoing Operation"
+msgstr "عملية صادر"
+
+#: .\templates\base.html:207
+msgid "Outgoings List"
+msgstr "قائمة  عمليات الصادر"
+
+#: .\templates\base.html:214
+msgid "Reports"
+msgstr "التقارير"
+
+#: .\templates\base.html:219
+msgid " reports Stock movement"
+msgstr ""
+
+#: .\templates\base.html:237
+msgid "Incoming Return Operation"
+msgstr "عملية المرتجع الوارد"
+
+#: .\templates\base.html:240
+#: .\transactions\templates\incomreturns\create_incomreturn.html:16
+msgid "New Incoming Return Operation"
+msgstr "اضافة عملية مرتجع وارد"
+
+#: .\templates\base.html:245
+msgid "Incoming Return List"
+msgstr "قائمة عملية مرتجع وارد"
+
+#: .\templates\base.html:252
+msgid "Outgoing Return Operation"
+msgstr "عملية مرتجع صادر"
+
+#: .\templates\base.html:255
+#: .\transactions\templates\outgoingreturns\create_outgoingreturn.html:12
+msgid "New Outgoing Return Operation"
+msgstr "اضافة عملية مرتجع صادر"
+
+#: .\templates\base.html:257
+msgid "Outgoing Return List"
+msgstr "قائمة المرتجع الصادر"
+
+#: .\templates\base.html:264
+msgid "Transfer Operations"
+msgstr "عملية تحويل مخزني"
+
+#: .\templates\base.html:267
+msgid "New Stock Transfer"
+msgstr "اضافة عملية تحويل مخزني"
+
+#: .\templates\base.html:269
+msgid "Stock Transfer List"
+msgstr "قائمة تحويل مخزني"
+
+#: .\templates\base.html:275
+msgid " Damages"
+msgstr "عمليات تلف مخزني"
+
+#: .\templates\base.html:278
+#: .\transactions\templates\damage_operation\create_damage_operation.html:7
+#: .\transactions\templates\damage_operation\create_damage_operation.html:15
+msgid "New Damage Operation"
+msgstr "اضافة عملية تلف "
+
+#: .\templates\base.html:280
+msgid "Damage Operations List"
+msgstr "قائمة عمليات تلف"
+
+#: .\templates\base.html:285
+msgid "About"
+msgstr "نبذه عنا"
+
+#: .\templates\base.html:297
+msgid "Logout"
+msgstr "الخروج من الموقع"
+
+#: .\transactions\forms.py:446
+msgid "The transfer date cannot be in the future (tomorrow or later)."
+msgstr "خطأ في تاريخ هذه العملية يجب الا يكون التاريخ مستقبلي."
+
+#: .\transactions\models.py:95
+msgid "Insufficient stock."
+msgstr "لا يوجد كمية كافية في هذا المخزن"
+
+#: .\transactions\models.py:332
+msgid "Damage Operation"
+msgstr ""
+
+#: .\transactions\models.py:333
+msgid "Damage Operations"
+msgstr "عملية تلف"
+
+#: .\transactions\models.py:402
+msgid "Stock Transfer Operation"
+msgstr "عملية تحويل مخزني"
+
+#: .\transactions\models.py:403
+msgid "Stock Transfer Operations"
+msgstr ""
+
+#: .\transactions\templates\damage_operation\create_damage_operation.html:35
+#: .\transactions\templates\incoperations\create_incoming.html:27
+#: .\transactions\templates\incoperations\create_incoming4.html:22
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:29
+#: .\transactions\templates\outoperations\create_outgoing.html:27
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:35
+msgid "Operation Details"
+msgstr "تفاصيل العملية"
+
+#: .\transactions\templates\damage_operation\create_damage_operation.html:55
+#, fuzzy
+#| msgid " Damages"
+msgid "Damage Items"
+msgstr "عمليات تلف مخزني"
+
+#: .\transactions\templates\damage_operation\create_damage_operation.html:80
+#: .\transactions\templates\incoperations\create_incoming4.html:128
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:80
+msgid "+ Add More"
+msgstr "اضافة"
+
+#: .\transactions\templates\incoperations\create_incoming.html:30
+#: .\transactions\templates\outoperations\create_outgoing.html:30
+msgid "Stock:"
+msgstr "المخزن"
+
+#: .\transactions\templates\incoperations\create_incoming.html:37
+#: .\transactions\templates\outoperations\create_outgoing.html:37
+msgid "Date:"
+msgstr "تاريخ عملية الصادر"
+
+#: .\transactions\templates\incoperations\create_incoming.html:48
+msgid "Paper Number:"
+msgstr "الرقم الورقي:"
+
+#: .\transactions\templates\incoperations\create_incoming.html:57
+msgid "Supplier:"
+msgstr "المورد"
+
+#: .\transactions\templates\incoperations\create_incoming.html:61
+msgid "Station:"
+msgstr "المحطة"
+
+#: .\transactions\templates\incoperations\create_incoming.html:65
+msgid "Supply Order Number:"
+msgstr "رقم سند التوريد"
+
+#: .\transactions\templates\incoperations\create_incoming.html:71
+msgid "Deliverer Name:"
+msgstr "اسم المسلم"
+
+#: .\transactions\templates\incoperations\create_incoming.html:75
+msgid "Deliverer Military Number:"
+msgstr "الرقم الجهادي للمسلم"
+
+#: .\transactions\templates\incoperations\create_incoming.html:81
+msgid "Receiver Name:"
+msgstr "اسم المستلم:"
+
+#: .\transactions\templates\incoperations\create_incoming.html:85
+msgid "Receiver Military Number:"
+msgstr "الرقم الجهادي للمستلم"
+
+#: .\transactions\templates\incoperations\create_incoming.html:90
+msgid "Statement:"
+msgstr "البيان"
+
+#: .\transactions\templates\incoperations\create_incoming.html:97
+msgid "Incoming Items:"
+msgstr "تفاصيل الاصناف"
+
+#: .\transactions\templates\incoperations\create_incoming.html:103
+msgid "Category:"
+msgstr "الصنف"
+
+#: .\transactions\templates\incoperations\create_incoming.html:107
+msgid "Quantity:"
+msgstr "الكمية"
+
+#: .\transactions\templates\incoperations\create_incoming.html:111
+msgid "Notes:"
+msgstr "ملاحظات"
+
+#: .\transactions\templates\incoperations\create_incoming.html:128
+#: .\transactions\templates\outoperations\create_outgoing.html:115
+msgid "Save Operation:"
+msgstr "عملية تلف"
+
+#: .\transactions\templates\incoperations\create_incoming.html:129
+#: .\transactions\templates\outoperations\create_outgoing.html:116
+msgid "Reset:"
+msgstr "تهيئة"
+
+#: .\transactions\templates\incoperations\create_incoming.html:130
+#: .\transactions\templates\outoperations\create_outgoing.html:117
+msgid "Cancel:"
+msgstr "الغاء"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:44
+msgid "Stock"
+msgstr "المخزن"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:49
+msgid "Date"
+msgstr "تاريخ عملية الصادر"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:54
+#: .\transactions\templates\outoperations\create_outgoing.html:48
+msgid "Paper Number"
+msgstr "الرقم الورقي"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:59
+msgid "Supplier"
+msgstr "المورد"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:64
+msgid "Station"
+msgstr "المحطة"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:69
+msgid "Supply Order Number"
+msgstr "رقم سند التوريد"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:74
+#: .\transactions\templates\outoperations\create_outgoing.html:58
+msgid "Deliverer Name"
+msgstr "اسم المسلم"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:79
+msgid "Deliverer ID Number"
+msgstr "الرقم الجهادي للمسلم"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:84
+#: .\transactions\templates\outoperations\create_outgoing.html:68
+msgid "Receiver Name"
+msgstr "اسم المستلم:"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:89
+msgid "Receiver ID Number"
+msgstr "الرقم الجهادي للمستلم"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:94
+#: .\transactions\templates\outoperations\create_outgoing.html:77
+msgid "Statement"
+msgstr "البيان"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:103
+msgid "Incoming Items"
+msgstr "تفاصيل الاصناف"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:115
+#: .\transactions\templates\outoperations\create_outgoing.html:94
+msgid "Quantity"
+msgstr "الكمية"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:119
+#: .\transactions\templates\outoperations\create_outgoing.html:98
+msgid "Notes"
+msgstr "ملاحظات"
+
+#: .\transactions\templates\incoperations\create_incoming4.html:136
+msgid "Add Incoming Operation"
+msgstr " اضافة عملية وارد"
+
+#: .\transactions\templates\outgoingreturns\create_outgoingreturn.html:26
+msgid "Return Operation Details"
+msgstr "تفاصيل العملية"
+
+#: .\transactions\templates\outgoingreturns\create_outgoingreturn.html:48
+msgid "Returned Items"
+msgstr "عناصر المرتجع"
+
+#: .\transactions\templates\outgoingreturns\create_outgoingreturn.html:77
+msgid "Add Outgoing Return Operation"
+msgstr "عملية مرتجع صادر"
+
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:47
+msgid "Beneficiar"
+msgstr "المستفيد"
+
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:76
+msgid "Outgoing Items"
+msgstr "تفاصيل الاصناف"
+
+#: ⁨.\transactions\templates\outoperations\create_outgoing copy.html⁩:111
+msgid "Add Outgoing Operation"
+msgstr " اضافة عملية صادر"
+
+#: .\transactions\templates\outoperations\create_outgoing.html:62
+#, fuzzy
+#| msgid "Deliverer Military Number:"
+msgid "Deliverer Military Number"
+msgstr "الرقم الجهادي للمسلم"
+
+#: .\transactions\templates\outoperations\create_outgoing.html:72
+#, fuzzy
+#| msgid "Receiver Military Number:"
+msgid "Receiver Military Number"
+msgstr "الرقم الجهادي للمستلم"
+
+#: .\transactions\templates\outoperations\create_outgoing.html:84
+#, fuzzy
+#| msgid "Outgoing Items"
+msgid "Outgoing Items:"
+msgstr "تفاصيل الاصناف"
+
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:7
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:15
+msgid "New Transfer Operation"
+msgstr "اضافة عملية تحويل مخزني"
+
+#: .\transactions\templates\stock_transfer\create_stock_transfer_operation.html:55
+msgid "Transfer Items"
+msgstr "أصناف تحويل مخزني"
+
+#: .\transactions\views.py:83
+msgid "Incoming operation created successfully."
+msgstr "تم إنشاء عملية الوارد بنجاح."
+
+#: .\transactions\views.py:286
+msgid "Outgoing operation created successfully."
+msgstr "تم إنشاء عملية الصار بنجاح."
+
+#: .\transactions\views.py:290
+msgid "Error saving operation: "
+msgstr "خطأ أثناء حفظ العملية:"
+
+#~ msgid "quantity"
+#~ msgstr "الكمية"
+
+#~| msgid "Category"
+#~ msgid "category"
+#~ msgstr "الصنف"

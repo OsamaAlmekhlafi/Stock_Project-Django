@@ -1,0 +1,67 @@
+<!-- reports/stock_status_report.html -->
+
+{% extends "base.html" %}
+{% load crispy_forms_tags %}
+
+
+{% block title %}
+Stock Status Report
+{% endblock title %}
+<h1>تقرير حالة المخزن</h1>
+{% block content %}
+
+<div class="container mt-4">
+    <div style="color:#575757; font-style: bold; font-size: 3rem; border-bottom: 1px solid white;">Stock Status Report
+    </div>
+
+
+
+<form method="post">
+    {% csrf_token %}
+    {% comment %} {{ form.as_p }} {% endcomment %}
+    <div class="form-group">
+        {% comment %} {{ form.stock.label_tag }}: {% endcomment %}
+        {{ form.stock|as_crispy_field }}
+
+    </div>
+    <div  class="card-header bg-date text-white">
+        <p>{{ form.start_date|as_crispy_field }}  {{ form.end_date|as_crispy_field }}</p>
+
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">عرض التقرير</button>
+</form>
+
+{% if selected_stock %}
+        <br>
+        <div class="card-header bg-info text-white">
+            <h3>المخزن: {{ selected_stock.name }}</h3>
+
+        </div>
+    <table class="table table-striped">
+        <thead class="thead-dark">
+            <tr>
+                <th class="text-center">الصنف</th>
+                <th class="text-center">الوحدة</th>
+                <th class="text-center">الرصيد الافتتاحي</th>
+                <th class="text-center">الكمية المتوفرة</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in stock_items %}
+            <tr>
+                <td class="align-middle">{{ item.category.name }}</td>
+                <td class="align-middle">{{ item.unit_of_measurement }}</td>
+                <td class="align-middle">{{ item.initial_balance }}</td>
+                <td class="align-middle">{{ item.current_quantity }}</td>
+            </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="4" class="text-center text-danger">لا توجد كميات متاحة لهذا التقرير في المخازن.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% comment %} <p class="font-weight-bold"> إجمالي الكمية المتوفرة {{}} {% endcomment %}
+{% endif %}
+</div>
+{% endblock content %}

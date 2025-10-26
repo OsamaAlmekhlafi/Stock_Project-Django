@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+{% load static%}
+
+{% load i18n %}   
+
+{% block content %}
+
+{% block title %}
+Home
+{% endblock title %}
+<!DOCTYPE html>
+<head>
+
+  <!-- font awesome cdn -->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
+    integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
+<header>
+    <a href="{% url 'logout' %}" class="logout-button btn btn-danger">
+        <i class="fa fa-sign-out"></i> Logout
+    </a>
+</header>
+</head>
+<html lang="{{ LANGUAGE_CODE }}" dir="{% if LANGUAGE_CODE == 'ar' %}rtl{% else %}ltr{% endif %}">
+
+<p>{% trans "Welcome!" %}</p>
+<form action="{% url 'set_language' %}" method="post" id="languageForm">
+    {% csrf_token %}
+    <i class="fa fa-language" aria-hidden="true"></i>
+    <input name="next" type="hidden" value="{{ request.get_full_path|slice:'3:' }}">
+    <select name="language" onchange="document.getElementById('languageForm').submit();">
+        {% get_current_language as LANGUAGE_CODE %}
+        {% get_available_languages as LANGUAGES %}
+        {% get_language_info_list for LANGUAGES as languages %}
+        {% for language in languages %}
+            <option value="{{ language.code }}"{% if language.code == LANGUAGE_CODE %} selected{% endif %}>
+                {% if language.code == 'ar' %}
+                    <img src="{% static 'images/flags/yemen.png' %}" alt="ar" style="width: 20px; height: 15px; margin-right: 5px;">
+                {% elif language.code == 'en' %}
+                    <img src="{% static 'images/flags/usa.png' %}" alt="en" style="width: 20px; height: 15px; margin-right: 5px;">
+                {% endif %}
+                {{ language.name_local }} ({{ language.code }})
+            </option>
+        {% endfor %}
+    </select>
+</form>
+ 
+
+
+
+{% comment %} <form action="{% url 'set_language' %}" method="post">{% csrf_token %}
+    <input name="next" type="hidden" value="{{ request.get_full_path|slice:'3:' }}">
+    <select name="language">
+        {% get_current_language as LANGUAGE_CODE %}
+        {% get_available_languages as LANGUAGES %}
+        {% get_language_info_list for LANGUAGES as languages %}
+        {% for language in languages %}
+            <option value="{{ language.code }}"{% if language.code == LANGUAGE_CODE %} selected{% endif %}>
+                {{ language.name_local }} ({{ language.code }})
+            </option>
+        {% endfor %}
+    </select>
+    <input type="submit" value="Go">
+</form> {% endcomment %}
+
+{% comment %} <li>
+    <form action="{% url 'set_language'  %}" method="post">{% csrf_token %}
+        {% get_current_language as LANGUAGE_CODE %}                                         
+        <input name="next" type="hidden" value="{{ request.get_full_path|slice:'3:' }}">
+        {% if LANGUAGE_CODE == 'ar' %}
+            <button type='submit' name='language' value='en' class="icon solid fa-language">
+                <span class="label"></span>English
+            </button>
+        {% else %}
+            <button type='submit' name='language' value='ar' class="icon solid fa-language">
+                <span class="label"></span>عربي
+            </button>
+        {% endif %}
+    </form>
+</li> {% endcomment %}
+
+<div style="color:#464646; font-style: bold; font-size: 3rem; border-bottom: 1px solid #464646;">{% trans "Welcome 🙆‍♂️," %}{{ request.user.username }}</div>
+
+<br>
+
+<div id="container" style="position: relative; height:45vh; border: 1.2mm ridge #4e6570; border-radius: 30px;" class="align-middle table-bordered">
+    <canvas id="bar-graph"></canvas>
+</div>
+
+<br>
+
+<div class="row">
+    <div class="col-md-6">
+        <a href="{% url "create_incoming" %}" class="btn btn-success btn-lg btn-block btn-huge">{% trans "New Incoming Operation"%}</a>
+    </div>
+    <div class="col-md-6">
+        <a href="{% url "create_outgoing" %}" class="btn btn-success btn-lg btn-block btn-huge">{% trans "New Outgoing Operation"%}</a>
+    </div>
+</div>
+
+<br>
+
+<div class="content-section">
+    <div class="row"><!-- Log on to codeastro.com for more projects -->
+
+        <div class="col-md-6">
+            <div style="color: #464646; font-style: bold; font-size: 1.3em; border-bottom: 2px solid #464646">{% trans "Recent Outgoing"%}</div><br>
+                <div class="row">               
+                    <div class="col-md-9"> 
+                         No: #9484384434 <br> 
+                         by <b>Username</b> <br>
+                        <small><i>23/09/2024</i></small>
+                    </div>
+                    <div class="col-md-2"> <br> $ <br> <a href="{% url "outgoing_beneficiar_report" %}">View </a> </div>
+                </div>
+        </div>
+
+        <div class="col-md-6">
+            <div style="color: #464646; font-style: bold; font-size: 1.3em; border-bottom: 2px solid #464646">{% trans "Recent Incoming"%}</div><br>
+            
+                <div class="row">   <!-- Log on to codeastro.com for more projects -->            
+                    <div class="col-md-9"> 
+                         No: #32445454<br> 
+                         by <b>Username</b> <br>
+                        <small><i>3/10/2024</i></small>
+                    </div>
+                    <div class="col-md-2"> <br>$total  <br> <a href="#">View </a> </div>
+                </div>
+        </div>
+
+    </div>
+    {% comment %} <footer>
+        Osama
+    </footer>  {% endcomment %}
+
+</div><!-- Log on to codeastro.com for more projects -->
+{% endblock content %} 

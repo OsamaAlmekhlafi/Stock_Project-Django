@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% block title %}
+Incoming Operations Report by Supplier or Station
+{% endblock title %}
+
+<div class="container my-4">
+    <h1 class="text-center text-primary">تقرير عمليات الوارد حسب المورد أو المحطة</h1>
+
+    <form method="post" class="my-4 p-4 bg-light rounded shadow-sm">
+        {% csrf_token %}
+        <div class="form-group">
+            {{ form.as_p }}
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">عرض التقرير</button>
+    </form>
+
+    {% if selected_supplier or selected_station %}
+        <div class="mt-4">
+            {% if selected_supplier %}
+                <h3 class="text-secondary">المورد: {{ selected_supplier.name }}</h3>
+            {% elif selected_station %}
+                <h3 class="text-secondary">المحطة: {{ selected_station.name }}</h3>
+            {% endif %}
+
+            <table class="table table-hover table-bordered mt-3">
+                <thead class="thead-dark">
+                    <tr>
+                        <th class="text-center">التاريخ</th>
+                        <th class="text-center">الكمية</th>
+                        <th class="text-center">المخزن</th>
+                        <th class="text-center">الملاحظات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for operation in incoming_operations %}
+                        <tr>
+                            <td class="text-center">{{ operation.date }}</td>
+                            <td class="text-center">
+                                {% for item in operation.incomingitem_set.all %}
+                                    {{ item.quantity }}<br>
+                                {% endfor %}
+                            </td>
+                            <td class="text-center">{{ operation.stock.name }}</td>
+                            <td class="text-center">{{ operation.statement }}</td>
+                        </tr>
+                    {% empty %}
+                        <tr>
+                            <td colspan="4" class="text-center text-danger">لا توجد عمليات وارد لهذا المورد أو المحطة.</td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+            <p class="text-right font-weight-bold">إجمالي الكمية الواردة: {{ incoming_total }}</p>
+        </div>
+    {% endif %}
+</div>
+
+{% endblock content %}

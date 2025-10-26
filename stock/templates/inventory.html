@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% load widget_tweaks %}
+{% load i18n %}
+{% block title %}
+  list
+{% endblock title %}
+
+{% block content %}
+
+<div class="row">
+  <div class="col-md-13">
+    <!-- messages here -->
+    <div class="container">
+      <!-- block content -->
+      <div class="row" style="color: #4e4e4e; font-style: bold; font-size: 3rem; ">
+        <div class="col-md-8">{% trans "Inventory List"%}</div>
+        <div class="col-md-4">
+          <div style="float:right;"> <a class="btn btn-success" href="{% url "create_stock" %}">{% trans "Add New Stock"%}</a> </div>
+        </div>
+      </div>
+
+      <div style="border-bottom: 1px solid white;"></div>
+
+      <br>
+
+      <table class="table table-css table-bordered table-hover">
+
+        {% comment %} Search {% endcomment %}
+        <form method="get">
+          <div class="input-group search">
+            {% comment %} <input type="search" class="form-control textinput" placeholder="Search by stock name"> {% endcomment %}
+            {% render_field filter.form.name  class="form-control textinput" placeholder="Search by Stock Name" %}
+            <div class="input-group-append">
+              <button type="submit" class="btn btn-pink"> {% trans "Search"%} </button>
+            </div>
+          </div>
+        </form>
+
+        <br>
+
+        <thead class="thead-dark align-middle">
+          <tr>
+            <th>{% trans "ID"%}</th>
+            <th>{% trans "Stock Name"%}</th>
+            <th>{% trans "Ameen Stock"%}</th>
+            <th>{% trans "Phone Number Stock"%}</th>
+            <th>{% trans "Created AT"%}</th>
+            <th>{% trans "Actions"%}</th>
+          </tr>
+        </thead>
+
+        {% if stocks %} 
+        
+        <tbody>
+          {% for stock in stocks %}
+          
+            <tr>
+              <td>
+                <p>{{stock.id | truncatechars:12}}</p>
+              </td>
+              <td>
+                <p>{{stock.name | title}}</p>
+              </td>
+              <td class="align-middle">{{stock.stocker_name}}</td>
+              <td class="align-middle">{{stock.phone_number}}</td>
+              <td class="align-middle">{{stock.date|date:"d ,m ,Y"}}</td>
+              <td class="align-middle">
+                <a href="{% url "update_stock" stock.pk %}" class="btn btn-info btn-sm">{% trans "Edit Details"%}</a>
+                <a href="{% url "delete_stock" stock.pk %}" class="btn btn-danger btn-sm"> {% trans "Delete Stock"%} </a>
+                {% comment %} <a href="{% url "freeze_stock" stock.pk %}" class="btn btn-danger btn-sm"> Freeze Stock </a> {% endcomment %}
+              </td>
+            </tr>
+          {% endfor %}
+        </tbody>
+
+      </table>
+{% comment %} 
+      <div class="align-middle">
+        {% if is_paginated %}
+          {% if stocks.has_previous %}
+            <a class="btn btn-outline-info mb-4" href="?page=1">First</a>
+            <a class="btn btn-outline-info mb-4" href="?page={{stocks.previous_page_number}}">Previous</a>
+          {% endif %}
+          <a class="btn btn-info mb-4" href="#">1</a>
+          <a class="btn btn-outline-info mb-4" href="#">2</a>
+          <a class="btn btn-outline-info mb-4" href="#">Next</a>
+          <a class="btn btn-outline-info mb-4" href="#">Last</a>
+        {% endif %}
+
+      </div> {% endcomment %}
+        
+      <div class="align-middle">
+        {% if is_paginated %}
+
+            {% if page_obj.has_previous %}
+                <a class="btn btn-outline-info mb-4" href="?page=1">First</a>
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.previous_page_number }}">Previous</a>
+            {% endif %}
+
+            {% for num in page_obj.paginator.page_range %}
+                {% if page_obj.number == num %}
+                    <a class="btn btn-info mb-4" href="?page={{ num }}">{{ num }}</a>
+                {% elif num > page_obj.number|add:'-3' and num < page_obj.number|add:'3' %}
+                    <a class="btn btn-outline-info mb-4" href="?page={{ num }}">{{ num }}</a>
+                {% endif %}
+            {% endfor %}
+
+            {% if page_obj.has_next %}<!-- Log on to codeastro.com for more projects -->
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.next_page_number }}">Next</a>
+                <a class="btn btn-outline-info mb-4" href="?page={{ page_obj.paginator.num_pages }}">Last</a>
+            {% endif %}
+
+        {% endif %}
+      </div>
+
+
+      {% else %}
+      <br><br><br><br><br><br><br><br>
+      <div style="color: #575757; font-style: bold; font-size: 1.5rem; text-align: center;">The records are empty.
+        Please try
+        adding some.</div>
+      {% endif %}
+
+    </div>
+  </div>
+  <br>
+
+</div>
+
+{% endblock content %}

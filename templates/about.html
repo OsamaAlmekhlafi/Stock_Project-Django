@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+
+{% block title %} About {% endblock title %}
+
+
+{% block content %}
+    
+    {% comment %} {% if  user.is_authenticated  %}
+        <br>
+        <a href="{% url 'home' %}" class="btn btn-secondary">Go Back</a>
+    {% endif %}     {% endcomment %}
+    
+    {% comment %} <div class="align-middle" style="color: #4caf50; font-style: bold; font-size: 3rem;">IMS</div>
+    <div class="align-middle" style="color: rgb(73, 73, 73)">An Inventory Management System</div>
+    <br><br>
+
+    <div class="align-middle"> 
+        <h2 style="color:#4caf50">| About |</h3> <br>
+            <p>
+                IMS is a simple inventory management software created for the requirements of a company.
+                The software is capable of keeping track of incoming and outgoing stock with a dynamically rendered bill. 
+                Each supplier is provided with a profile where they can see the history of their transactions with the company.
+            </p>
+        <br>
+    </div>
+        <h2 style="color:#4caf50" class="align-middle">| Features |</h3> <br>
+            <ul style="display:table; margin:0 auto; ">                
+                <li style="color:#494949;">Interactive Chart to display current available stock</li>
+                <li style="color:#494949;">Stock details like current available stock are maintained</li>
+                <li style="color:#494949;">Incoming transactions are done through purchases</li>
+                <li style="color:#494949;">Outgoing transactions are done through sales</li>
+                <li style="color:#494949;">Every transaction performed through the software is recorded</li>
+                <li style="color:#494949;">Bill is dynamically rendered and can be printed</li>
+                <li style="color:#494949;">Separate profiles are maintained for suppliers</li>
+            </ul>  
+        <br> {% endcomment %}
+    <div class="align-middle">
+        <h1 style="color:#4caf50" >| Developer |</h1> <br>
+            <p>Osama Mudhish</p>
+            <br><br><br>
+    </div>
+
+
+
+    <div class="align-middle"> 
+        <h2 style="color:#4caf50">| About Developer Address |</h3> <br>
+            <p>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d242.28315254788978!2d43.9565658!3d13.686292199999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x161c65614f0a81f3%3A0x679cebe919a83f21!2z2KjZitiqINij2LPYp9mF2Kkg2KfZhNit2K_Yp9iv!5e0!3m2!1sen!2s!4v1736801863601!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </p>
+        <br>
+    </div>
+    {% if  user.is_authenticated  %}
+    <br>
+    <a href="{% url 'home' %}" class="btn btn-secondary">Go Back</a>
+    {% endif %} 
+    
+{% endblock content %}
