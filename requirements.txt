@@ -14,7 +14,7 @@ django-admin-material==0.1.0
 django-filter==24.3
 django-grappelli==4.0.1
 django-jazzmin==3.0.0
-django-suit @ https://github.com/darklow/django-suit/tarball/v2#sha256=b40c916de9528ca86bcccd42d1fd54e7773e5071d2bfd9efc576039c1a441c0b
+django-suit @ https://github.com/darklow/django-suit/tarball/v2
 django-widget-tweaks==1.5.0
 et-xmlfile==1.1.0
 html5lib==1.1
